@@ -7,8 +7,8 @@
   --paper: #ffffff;
   --accent: #f8e71c;   /* count yellow */
   --logo: #66bef9;     /* light blue */
-  --didot: "Bodoni Moda", "Didot", "Times New Roman", serif;
-  --franklin: "Libre Franklin", "Franklin Gothic Medium", "Helvetica Neue", Arial, sans-serif;
+  --didot: "Figtree", "Helvetica Neue", Arial, sans-serif;
+  --franklin: "Figtree", "Helvetica Neue", Arial, sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -83,7 +83,7 @@ a { text-decoration: none; color: inherit; }
 .collection-index a.coll {
   display: block;
   font-family: var(--didot);
-  font-weight: 700;
+  font-weight: 800;
   font-size: clamp(44px, 7.4vw, 92px);
   line-height: 0.96;
   letter-spacing: 0.005em;
@@ -144,7 +144,7 @@ a { text-decoration: none; color: inherit; }
 
 .intro-title {
   font-family: var(--didot);
-  font-weight: 700;
+  font-weight: 800;
   font-size: clamp(54px, 9vw, 120px);
   line-height: 0.94;
   text-transform: uppercase;
@@ -223,6 +223,7 @@ a { text-decoration: none; color: inherit; }
 
 .page-body h2 {
   font-family: var(--didot);
+  font-weight: 800;
   font-size: clamp(40px, 6vw, 72px);
   text-transform: uppercase;
   color: var(--ink);
