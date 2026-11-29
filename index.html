@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Mathews — Photographs</title>
+<meta name="description" content="Luke Mathews. New York street photographs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <h1 class="site-title"><a href="index.html">Luke Mathews</a></h1>
+  <nav class="site-nav">
+    <a href="index.html" class="active">Collections</a>
+    <a href="about.html">About Luke</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<p class="index-label">Collections</p>
+
+<nav class="collection-index" id="collectionIndex" aria-label="Photo collections"></nav>
+
+<script src="js/data.js"></script>
+<script>
+  const nav = document.getElementById("collectionIndex");
+  for (const c of COLLECTIONS) {
+    const a = document.createElement("a");
+    a.className = "coll";
+    a.href = "collection.html?c=" + encodeURIComponent(c.slug);
+    a.innerHTML = c.title + "<sup>#" + c.images.length + "</sup>";
+    nav.appendChild(a);
+  }
+</script>
+
+</body>
+</html>

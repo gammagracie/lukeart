@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Mathews</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <h1 class="site-title">
+    <a href="index.html">Luke Mathews</a>
+    <span class="crumb" id="crumb"></span>
+  </h1>
+  <nav class="site-nav">
+    <a href="index.html">Collections</a>
+    <a href="about.html">About Luke</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="stage" id="stage">
+  <button class="arrow prev" id="prevBtn" aria-label="Previous">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 4 L7 12 L15 20"/></svg>
+  </button>
+  <button class="arrow next" id="nextBtn" aria-label="Next">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 4 L17 12 L9 20"/></svg>
+  </button>
+</main>
+
+<footer class="stage-footer">
+  <a href="index.html">&larr; All collections</a>
+  <span class="counter" id="counter"></span>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/collection.js"></script>
+
+</body>
+</html>
