@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 <script>try{var q=new URLSearchParams(location.search).get("font");var v=q||localStorage.getItem("lukeart-font")||"figtree";document.documentElement.dataset.font=(v==="ny")?"ny":"figtree";}catch(e){}</script>
 </head>
 <body>
@@ -24,6 +24,8 @@
   </nav>
 </header>
 
+<section class="sheet" id="sheet"></section>
+
 <main class="stage" id="stage">
   <button class="arrow prev" id="prevBtn" aria-label="Previous">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 4 L7 12 L15 20"/></svg>
@@ -33,15 +35,20 @@
   </button>
 </main>
 
+<nav class="strip" id="strip"></nav>
+
 <footer class="stage-footer">
-  <a href="index.html">&larr; All collections</a>
+  <span>
+    <a href="index.html">&larr; All collections</a>
+    <button class="back-to-sheet" id="backToSheet" type="button">Contact sheet</button>
+  </span>
   <span class="counter" id="counter"></span>
 </footer>
 
-<script src="js/archive-data.js"></script>
-<script src="js/data.js"></script>
-<script src="js/collection.js"></script>
+<script src="js/archive-data.js?v=3"></script>
+<script src="js/data.js?v=3"></script>
+<script src="js/collection.js?v=3"></script>
 
-<script src="js/font-toggle.js"></script>
+<script src="js/font-toggle.js?v=3"></script>
 </body>
 </html>
