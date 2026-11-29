@@ -1,6 +1,32 @@
 /* LUKE MATHEWS — photography portfolio
    Layout study: jaymaisel.com (gray ground, Didot index, Franklin Gothic chrome) */
 
+/* Version 2 faces: The New Yorker pairing */
+@font-face {
+  font-family: "NY Irvin";
+  src: url("../fonts/NYIrvin.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "ACaslon";
+  src: url("../fonts/ACaslonPro-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ACaslon";
+  src: url("../fonts/ACaslonPro-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ACaslon";
+  src: url("../fonts/ACaslonPro-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-display: swap;
+}
+
 :root {
   --bg: #666666;
   --ink: #000000;
@@ -232,6 +258,62 @@ a { text-decoration: none; color: inherit; }
 }
 
 .page-body a { color: var(--accent); }
+
+/* ---------- version 2: New Yorker ---------- */
+
+:root[data-font="ny"] body { font-family: "ACaslon", Georgia, serif; }
+
+:root[data-font="ny"] .site-title {
+  font-family: "NY Irvin", serif;
+  font-weight: 400;
+  font-size: 21px;
+  letter-spacing: 0.05em;
+}
+
+:root[data-font="ny"] .site-nav a,
+:root[data-font="ny"] .index-label,
+:root[data-font="ny"] .stage-footer,
+:root[data-font="ny"] .continue-btn,
+:root[data-font="ny"] .font-toggle {
+  font-family: "ACaslon", Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+}
+
+:root[data-font="ny"] .collection-index a.coll,
+:root[data-font="ny"] .intro-title,
+:root[data-font="ny"] .page-body h2 {
+  font-family: "NY Irvin", serif;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  line-height: 1.02;
+}
+
+:root[data-font="ny"] .collection-index a.coll sup {
+  font-family: "ACaslon", Georgia, serif;
+  font-style: italic;
+}
+
+:root[data-font="ny"] .intro-text,
+:root[data-font="ny"] .page-body {
+  font-family: "ACaslon", Georgia, serif;
+  font-size: 16.5px;
+}
+
+/* header font toggle */
+.font-toggle {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 3px;
+  color: var(--paper);
+  font-family: var(--franklin);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  cursor: pointer;
+}
+.font-toggle:hover { color: var(--accent); border-color: var(--accent); }
 
 /* ---------- small screens ---------- */
 
