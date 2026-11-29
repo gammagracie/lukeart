@@ -53,3 +53,15 @@ const COLLECTIONS = [
     ],
   },
 ];
+
+// Full archive pulled from @sonyblockbuster (private account), newest first.
+if (typeof ARCHIVE !== "undefined") {
+  COLLECTIONS.push({
+    slug: "archive",
+    title: "Archive",
+    intro:
+      "Everything. Six hundred and eighty-six photographs from @sonyblockbuster, " +
+      "newest first — the whole roll, uncurated. Start walking.",
+    images: ARCHIVE.map((src) => ({ src, alt: "Photograph by Luke Mathews" })),
+  });
+}

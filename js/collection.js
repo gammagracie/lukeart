@@ -23,18 +23,24 @@
     const s = document.createElement("div");
     s.className = "slide";
     const img = document.createElement("img");
-    img.src = im.src;
+    img.dataset.src = im.src;
     img.alt = im.alt || "";
-    img.loading = "lazy";
     s.appendChild(img);
     stage.appendChild(s);
     slides.push(s);
   }
 
   let i = 0;
+  function hydrate(k) {
+    // Load only the current slide's image and its neighbors.
+    const s = slides[(k + slides.length) % slides.length];
+    const img = s && s.querySelector("img[data-src]");
+    if (img) { img.src = img.dataset.src; img.removeAttribute("data-src"); }
+  }
   function show(n) {
     i = (n + slides.length) % slides.length;
     slides.forEach((s, k) => s.classList.toggle("current", k === i));
+    hydrate(i); hydrate(i + 1); hydrate(i - 1);
     counter.textContent = i === 0 ? coll.images.length + " photographs" : i + " / " + coll.images.length;
   }
 
