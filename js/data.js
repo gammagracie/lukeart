@@ -11,6 +11,18 @@ const COLLECTIONS = [
     images: [
       { src: "images/luke-01.jpg", alt: "Shirtless man with a towel draped over his head standing in hard sun against graffiti-covered metal doors" },
       { src: "images/luke-02.jpg", alt: "Older man with a white mustache leaning out of a brick tenement window" },
+      { src: "images/picks/lp-0013.jpg", alt: "Old man in a pinstripe jacket sitting at an outdoor table with an iced drink" },
+      { src: "images/picks/lp-0065.jpg", alt: "Man in a plaid coat studying the shelves outside a corner bodega" },
+      { src: "images/picks/lp-0165.jpg", alt: "Sneakered feet mid-jump above a Midtown sidewalk" },
+      { src: "images/picks/lp-0169.jpg", alt: "Three people sharing a bench on the sidewalk, cane and all" },
+      { src: "images/picks/lp-1058.jpg", alt: "Two men outside the green doors of an Off-Track Betting parlor" },
+      { src: "images/picks/lp-1118.jpg", alt: "Man with a cane resting at the edge of a granite fountain" },
+      { src: "images/picks/lp-1123.jpg", alt: "Man on a phone and an older woman passing a vitamin shop window" },
+      { src: "images/picks/lp-1124.jpg", alt: "Someone sitting inside the red LOVE sculpture's shadow" },
+      { src: "images/picks/lp-1131.jpg", alt: "Shoeshine man bent over his customer's shoes" },
+      { src: "images/picks/lp-1234.jpg", alt: "Office workers scattered along a fountain plaza wall at lunch" },
+      { src: "images/picks/lp-1381.jpg", alt: "Two figures in saffron yellow and deep red robes talking at night" },
+      { src: "images/picks/lp-1432.jpg", alt: "Man reading a newspaper against a wall while summer foot traffic passes" },
     ],
   },
   {
@@ -24,6 +36,12 @@ const COLLECTIONS = [
       { src: "images/luke-03.jpg", alt: "Shopping bag printed with bodysuit figures lying on wet asphalt among fallen seed pods" },
       { src: "images/luke-06.jpg", alt: "Small pink and purple kids' bike with training wheels on a sidewalk below graffiti reading miss you" },
       { src: "images/luke-08.jpg", alt: "Stripped blue bicycle frame locked to a street pole among fallen autumn leaves" },
+      { src: "images/picks/lp-0127.jpg", alt: "Window full of wigged mannequin heads watching the street" },
+      { src: "images/picks/lp-0171.jpg", alt: "Locked gate tagged BOMB with a stripped bike and confetti of trash" },
+      { src: "images/picks/lp-0276.jpg", alt: "Mannequin legs sticking out of black trash bags on a corner" },
+      { src: "images/picks/lp-1029.jpg", alt: "Doll's face peering out from behind a security grate" },
+      { src: "images/picks/lp-1052.jpg", alt: "Bare mannequin legs lashed to an iron fence in trash bags" },
+      { src: "images/picks/lp-1438.jpg", alt: "One orange shopping cart alone in an empty parking lot" },
     ],
   },
   {
@@ -36,6 +54,14 @@ const COLLECTIONS = [
     images: [
       { src: "images/luke-07.jpg", alt: "Maroon 1970s Lincoln Continental parked on a wet street outside Sarge's Delicatessen" },
       { src: "images/luke-10.jpg", alt: "Red Porsche 944 parked at night in front of graffiti-covered shutters under the Jodamo sign" },
+      { src: "images/picks/lp-0008.jpg", alt: "Red vintage Cadillac convertible rolling up a wide avenue" },
+      { src: "images/picks/lp-0071.jpg", alt: "Old red coupe parked at night under storefront light" },
+      { src: "images/picks/lp-0082.jpg", alt: "Battered brown sedan with a crumpled trunk waiting at the curb" },
+      { src: "images/picks/lp-0100.jpg", alt: "Van painted nose to tail in wildstyle graffiti" },
+      { src: "images/picks/lp-0177.jpg", alt: "Black muscle car and a blue Beetle nose to tail on a mural block" },
+      { src: "images/picks/lp-0257.jpg", alt: "Red pickup catching sun between Midtown towers" },
+      { src: "images/picks/lp-0721.jpg", alt: "Graffiti-bombed van in the snow reading While You Sleep" },
+      { src: "images/picks/lp-1462.jpg", alt: "Van buried in graffiti glowing under a streetlamp at night" },
     ],
   },
   {
@@ -49,6 +75,19 @@ const COLLECTIONS = [
       { src: "images/luke-04.jpg", alt: "Empty theater bathed in red light with a lit marquee heart hanging in front of velvet curtains" },
       { src: "images/luke-05.jpg", alt: "Empire State Building lit white at dusk between dark silhouetted buildings under heavy clouds" },
       { src: "images/luke-09.jpg", alt: "Red neon Jesus Saves cross glowing against a dark brick building at night" },
+      { src: "images/picks/lp-0119.jpg", alt: "Empire State Building disappearing into fog, lit from below" },
+      { src: "images/picks/lp-0277.jpg", alt: "Yellow cabs idling under sodium light at night" },
+      { src: "images/picks/lp-0280.jpg", alt: "Amsterdam Billiards neon burning red on a dark corner" },
+      { src: "images/picks/lp-0318.jpg", alt: "Yellow cab streaking past a rainy corner in a long exposure" },
+      { src: "images/picks/lp-0321.jpg", alt: "Houston Street corner store glowing orange on a wet night" },
+      { src: "images/picks/lp-0325.jpg", alt: "Empty intersection crossed by headlight trails at night" },
+      { src: "images/picks/lp-0883.jpg", alt: "Giant McDonald's marquee arches in lightbulbs over Times Square" },
+      { src: "images/picks/lp-0886.jpg", alt: "Bus smearing into light across a Times Square corner" },
+      { src: "images/picks/lp-0930.jpg", alt: "Park benches shining under lamplight in the rain" },
+      { src: "images/picks/lp-1022.jpg", alt: "Storm clouds burning red over an avenue at dusk" },
+      { src: "images/picks/lp-1040.jpg", alt: "Orange sunset silhouetting rooftops and taxis on the avenue" },
+      { src: "images/picks/lp-1043.jpg", alt: "Sun setting through the steel truss of a bridge" },
+      { src: "images/picks/lp-1360.jpg", alt: "Empire State Building's crown lit gold against the night" },
     ],
   },
   {
@@ -88,6 +127,51 @@ const COLLECTIONS = [
     ],
   },
 ];
+
+COLLECTIONS.push({
+  slug: "underground",
+  title: "Underground",
+  intro:
+    "Years on the benches of the Broadway–Lafayette platform: sleepers folded into " +
+    "winter coats, readers who never look up, and the trains going by so fast they " +
+    "turn to weather. The city's waiting room, photographed like it matters — because it does.",
+  images: [
+    { src: "images/picks/lp-0147.jpg", alt: "Empty subway platform seen across the tracks" },
+    { src: "images/picks/lp-0300.jpg", alt: "Broadway-Lafayette platform glowing across the dark tracks" },
+    { src: "images/picks/lp-0517.jpg", alt: "Subway tracks converging into the dark under a strip of light" },
+    { src: "images/picks/lp-0700.jpg", alt: "Long empty corridor collapsing into one-point perspective" },
+    { src: "images/picks/lp-0844.jpg", alt: "Riders in winter plaid on an orange-seated subway car" },
+    { src: "images/picks/lp-0984.jpg", alt: "Man waiting far down the platform under fluorescent light" },
+    { src: "images/picks/lp-0993.jpg", alt: "Riders on a wooden bench as a train blurs past behind them" },
+    { src: "images/picks/lp-1014.jpg", alt: "Sleeper folded over a platform bench beside a waiting train" },
+    { src: "images/picks/lp-1264.jpg", alt: "Couple keeping an eye on a sleeper at the end of their bench" },
+    { src: "images/picks/lp-1282.jpg", alt: "Warm-lit mezzanine of benches, every rider in their own world" },
+    { src: "images/picks/lp-1286.jpg", alt: "Figure sheltered under a blanket beside their bags on the platform" },
+    { src: "images/picks/lp-1308.jpg", alt: "Woman reading a red book while the bench beside her sleeps" },
+    { src: "images/picks/lp-1323.jpg", alt: "Sleeper on a bench as the express turns to streaks behind him" },
+  ],
+});
+
+COLLECTIONS.push({
+  slug: "walls",
+  title: "Walls",
+  intro:
+    "The city repaints itself nightly and signs nobody's name. Mosaic faces, spray-paint " +
+    "prophets, a jellyfish in whitewash, RAMBO in bubble letters — all of it free, all of " +
+    "it temporary, all of it worth stopping for.",
+  images: [
+    { src: "images/picks/lp-0072.jpg", alt: "Mosaic face set into a red-painted brick wall" },
+    { src: "images/picks/lp-0078.jpg", alt: "Ninja turtle mosaic above a doorway awning" },
+    { src: "images/picks/lp-0086.jpg", alt: "Giant blue eye mural reading Miss New York" },
+    { src: "images/picks/lp-0098.jpg", alt: "Mustached face mural looming over trash bags and a stoop garden" },
+    { src: "images/picks/lp-0453.jpg", alt: "Red-washed wall drawing of a grinning face saying ha" },
+    { src: "images/picks/lp-0588.jpg", alt: "Little skull and crown drawn in paint pen on a single brick" },
+    { src: "images/picks/lp-1464.jpg", alt: "Stenciled portrait eyes staring from the risers of a stairway" },
+    { src: "images/picks/lp-1466.jpg", alt: "White jellyfish painted on wet black asphalt" },
+    { src: "images/picks/lp-1480.jpg", alt: "Cartoon bird with a blue eye painted on a yellow wall" },
+    { src: "images/picks/lp-1483.jpg", alt: "RAMBO in silver bubble letters across a brick wall" },
+  ],
+});
 
 // Full archive pulled from @sonyblockbuster (private account), newest first.
 if (typeof ARCHIVE !== "undefined") {
