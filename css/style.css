@@ -12,8 +12,8 @@
   --bg: #666666;
   --ink: #000000;
   --paper: #ffffff;
-  --accent: #f8e71c;   /* count yellow */
-  --logo: #66bef9;     /* light blue */
+  --accent: #2fc6b4;   /* teal */
+  --logo: #c0532b;     /* rusty orange */
   --royal: #4169e1;    /* mobile arrows */
   --didot: "NY Irvin", Georgia, serif;
   --franklin: "Figtree", "Helvetica Neue", Arial, sans-serif;
@@ -21,11 +21,20 @@
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
-html, body {
+html {
   background: var(--bg);
+}
+
+html, body {
   color: var(--paper);
   font-family: var(--franklin);
   -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+  /* darker gray rising from the bottom-right corner toward the top left */
+  background: linear-gradient(315deg, #444444 0%, #585858 35%, var(--bg) 70%) fixed;
 }
 
 a { text-decoration: none; color: inherit; }
@@ -74,6 +83,34 @@ a { text-decoration: none; color: inherit; }
 
 .site-nav a:hover,
 .site-nav a.active { color: var(--accent); opacity: 1; }
+
+/* ---------- search ---------- */
+
+.search-bar { padding: 22px 40px 0; }
+
+.search-bar input {
+  width: min(420px, 100%);
+  background: none;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 8px 2px;
+  font-family: var(--franklin);
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  color: var(--paper);
+  outline: none;
+}
+
+.search-bar input::placeholder { color: rgba(255, 255, 255, 0.55); }
+.search-bar input:focus { border-bottom-color: var(--accent); }
+
+.search-results { padding: 0 40px 80px; }
+
+.search-empty {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.75);
+  padding-top: 6px;
+}
 
 /* ---------- index (home) ---------- */
 
@@ -400,6 +437,8 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
   .index-label { padding: 18px 20px 8px; }
   .collection-index { padding: 0 20px 60px; }
   .collection-index a.coll { font-size: 9.5vw; }
+  .search-bar { padding: 14px 20px 0; }
+  .search-results { padding: 0 20px 60px; }
   .slide { padding: 0 48px 20px; }
   .arrow { color: var(--royal); }
   .arrow:hover { color: var(--paper); }

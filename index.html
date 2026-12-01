@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=7">
+<link rel="stylesheet" href="css/style.css?v=8">
 </head>
 <body>
 
@@ -22,12 +22,21 @@
   <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </header>
 
-<p class="index-label">Collections</p>
+<div class="search-bar">
+  <input type="search" id="searchInput" placeholder="Search the photographs&hellip;" autocomplete="off" aria-label="Search the photographs">
+</div>
+
+<p class="index-label" id="indexLabel">Collections</p>
 
 <nav class="collection-index" id="collectionIndex" aria-label="Photo collections"></nav>
 
-<script src="js/archive-data.js?v=7"></script>
-<script src="js/data.js?v=7"></script>
+<div class="search-results" id="searchResults" hidden>
+  <div class="sheet-grid" id="resultsGrid"></div>
+  <p class="search-empty" id="searchEmpty" hidden>Nothing matches &mdash; try fewer words.</p>
+</div>
+
+<script src="js/archive-data.js?v=8"></script>
+<script src="js/data.js?v=8"></script>
 <script>
   const nav = document.getElementById("collectionIndex");
   for (const c of COLLECTIONS) {
@@ -39,6 +48,7 @@
   }
 </script>
 
-<script src="js/nav.js?v=7"></script>
+<script src="js/nav.js?v=8"></script>
+<script src="js/search.js?v=8"></script>
 </body>
 </html>

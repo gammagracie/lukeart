@@ -137,4 +137,8 @@
   });
 
   counter.textContent = coll.images.length + " photographs";
+
+  // Deep link (e.g. from search): ?i=N opens the carousel at that photo.
+  const deep = parseInt(new URLSearchParams(location.search).get("i"), 10);
+  if (!isNaN(deep) && deep >= 0 && deep < slides.length) openCarousel(deep);
 })();
