@@ -382,8 +382,8 @@ body.mode-carousel .back-to-sheet { display: inline; }
 
 .arrow:hover { color: var(--accent); }
 .arrow svg { width: 30px; height: 70px; display: block; }
-.arrow.prev { left: 18px; }
-.arrow.next { right: 18px; }
+.arrow.prev { left: 50px; }
+.arrow.next { right: 50px; }
 
 /* footer strip on collection pages */
 

@@ -25,6 +25,12 @@ const COLLECTIONS = [
       { src: "images/picks/lp-1234.jpg", alt: "Office workers scattered along a fountain plaza wall at lunch" },
       { src: "images/picks/lp-1381.jpg", alt: "Two figures in saffron yellow and deep red robes talking at night" },
       { src: "images/picks/lp-1432.jpg", alt: "Man reading a newspaper against a wall while summer foot traffic passes" },
+      // origin: dropped 2026-11-30 as 7.jpg, 11.jpg, 12.jpg, 13.jpg, 14.jpg (no EXIF)
+      { src: "images/picks/drop-07.jpg", origin: "7.jpg", alt: "Vendor on a crate reaching up through his racks of printed pants" },
+      { src: "images/picks/drop-11.jpg", origin: "11.jpg", alt: "Shopper in a flowing dress crossing Fifth Avenue with her bags in gold light" },
+      { src: "images/picks/drop-12.jpg", origin: "12.jpg", alt: "Man in a red shirt and flip-flops striding past the H&M corner" },
+      { src: "images/picks/drop-13.jpg", origin: "13.jpg", alt: "Shirt-and-tie man checking his phone beside a green trash can on Fifth" },
+      { src: "images/picks/drop-14.jpg", origin: "14.jpg", alt: "Summer crowd breaking around a woman in a sundress at the A|X corner" },
     ],
   },
   {
@@ -92,6 +98,9 @@ const COLLECTIONS = [
       { src: "images/picks/lp-1040.jpg", alt: "Orange sunset silhouetting rooftops and taxis on the avenue" },
       { src: "images/picks/lp-1043.jpg", alt: "Sun setting through the steel truss of a bridge" },
       { src: "images/picks/lp-1360.jpg", alt: "Empire State Building's crown lit gold against the night" },
+      // origin: dropped 2026-11-30 as 4.jpg, 5.jpg (no EXIF)
+      { src: "images/picks/drop-04.jpg", origin: "4.jpg", alt: "Fluted column raking into shadow against deep blue dusk" },
+      { src: "images/picks/drop-05.jpg", origin: "5.jpg", alt: "Looking up a lamplit fluted column to the cornice at dusk" },
     ],
   },
   {
@@ -177,6 +186,9 @@ COLLECTIONS.push({
     { src: "images/picks/lp-1466.jpg", alt: "White jellyfish painted on wet black asphalt" },
     { src: "images/picks/lp-1480.jpg", alt: "Cartoon bird with a blue eye painted on a yellow wall" },
     { src: "images/picks/lp-1483.jpg", alt: "RAMBO in silver bubble letters across a brick wall" },
+    // origin: dropped 2026-11-30 as 9.jpg, 10.jpg (no EXIF)
+    { src: "images/picks/drop-09.jpg", origin: "9.jpg", alt: "Social Network subway poster with scratched-out eyes and a Moustache tag" },
+    { src: "images/picks/drop-10.jpg", origin: "10.jpg", alt: "Nikita poster given a cursive moustache and blacked-out eyes" },
   ],
 });
 
@@ -199,6 +211,9 @@ COLLECTIONS.push({
     { src: "images/picks/lp-0703.jpg", alt: "Verrazzano bridge fading into fog over gray water" },
     { src: "images/picks/lp-1374.jpg", alt: "Steel Pier ferris wheel lit against the boardwalk night" },
     { src: "images/picks/lp-1389.jpg", alt: "Lone figure walking a cracked desert flat toward the mountains" },
+    // origin: dropped 2026-11-30 as 6.jpg, 8.jpg (no EXIF)
+    { src: "images/picks/drop-06.jpg", origin: "6.jpg", alt: "Two boys in matching orange plaid shirts posing on a dusty lane" },
+    { src: "images/picks/drop-08.jpg", origin: "8.jpg", alt: "Crescent moon over a lamplit backyard fence at dusk" },
   ],
 });
 
