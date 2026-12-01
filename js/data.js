@@ -36,7 +36,6 @@ const COLLECTIONS = [
       { src: "images/picks/drop-24.jpg", origin: "24.jpg", alt: "Smiling man in sunglasses carrying a bag of roses on First Avenue" },
       { src: "images/picks/drop-34.jpg", origin: "34.jpg", alt: "Man in a gunmetal suit and bright blue shoes waiting with his camo bag" },
       // origin: dropped 2026-12-01 as 49.jpg, 50.jpg (no EXIF)
-      { src: "images/picks/drop-49.jpg", origin: "49.jpg", alt: "Wind-blown shadow self-portrait on sunlit red brick" },
       { src: "images/picks/drop-50.jpg", origin: "50.jpg", alt: "Diane Keaton in her hat laughing beside a truck's liftgate at the light" },
     ],
   },
@@ -81,6 +80,9 @@ const COLLECTIONS = [
       { src: "images/picks/lp-1462.jpg", alt: "Van buried in graffiti glowing under a streetlamp at night" },
       // origin: dropped 2026-12-01 as 35.jpg (no EXIF)
       { src: "images/picks/drop-35.jpg", origin: "35.jpg", alt: "Brown Arctic Air van with its ladder rack rolling up a fresh-paved avenue" },
+      // moved in from Travels / City Lights: all cars live here now
+      { src: "images/picks/lp-0007.jpg", alt: "Back of a semi trailer catching gold light on the highway at dusk" },
+      { src: "images/picks/lp-0277.jpg", alt: "Yellow cabs idling under sodium light at night" },
     ],
   },
   {
@@ -95,7 +97,6 @@ const COLLECTIONS = [
       { src: "images/luke-05.jpg", alt: "Empire State Building lit white at dusk between dark silhouetted buildings under heavy clouds" },
       { src: "images/luke-09.jpg", alt: "Red neon Jesus Saves cross glowing against a dark brick building at night" },
       { src: "images/picks/lp-0119.jpg", alt: "Empire State Building disappearing into fog, lit from below" },
-      { src: "images/picks/lp-0277.jpg", alt: "Yellow cabs idling under sodium light at night" },
       { src: "images/picks/lp-0280.jpg", alt: "Amsterdam Billiards neon burning red on a dark corner" },
       { src: "images/picks/lp-0318.jpg", alt: "Yellow cab streaking past a rainy corner in a long exposure" },
       { src: "images/picks/lp-0321.jpg", alt: "Houston Street corner store glowing orange on a wet night" },
@@ -257,7 +258,6 @@ COLLECTIONS.push({
     "the flats. Sometimes the city lets him leave — proof the eye travels with him.",
   images: [
     { src: "images/picks/lp-0006.jpg", alt: "Basketball hoop nailed to a weathered barn against the treeline" },
-    { src: "images/picks/lp-0007.jpg", alt: "Back of a semi trailer catching gold light on the highway at dusk" },
     { src: "images/picks/lp-0017.jpg", alt: "Empty bench facing the sea on a coastal road" },
     { src: "images/picks/lp-0019.jpg", alt: "Panorama of a turquoise cove ringed with pines" },
     { src: "images/picks/lp-0033.jpg", alt: "Travel Inn sign over a flooded motel parking lot" },
@@ -272,6 +272,31 @@ COLLECTIONS.push({
     { src: "images/picks/drop-08.jpg", origin: "8.jpg", alt: "Crescent moon over a lamplit backyard fence at dusk" },
     // origin: dropped 2026-12-01 as 15.jpg (no EXIF)
     { src: "images/picks/drop-15.jpg", origin: "15.jpg", alt: "Strip-mall parking lot going blue at dusk under lamp flare" },
+  ],
+});
+
+COLLECTIONS.push({
+  slug: "shadows",
+  title: "Shadows",
+  intro:
+    "Cast, thrown, stretched, borrowed. Lampposts turned to fishhooks, flags folded " +
+    "over the sidewalk, a self-portrait the wind keeps restyling. The city's other " +
+    "population — attached at the feet, gone by evening.",
+  images: [
+    { src: "images/picks/drop-49.jpg", origin: "49.jpg", alt: "Wind-blown shadow self-portrait on sunlit red brick" },
+    { src: "images/archive/sb-0503.jpg", alt: "Wind-blown shadow self against red brick" },
+    { src: "images/archive/sb-0022.jpg", alt: "Head silhouette shadow on a sunlit wall" },
+    { src: "images/archive/sb-0101.jpg", alt: "Climbing figure's shadow thrown on a chain-link fence" },
+    { src: "images/archive/sb-0127.jpg", alt: "Street pole shadow like a hooked line on concrete" },
+    { src: "images/archive/sb-0157.jpg", alt: "Traffic light shadow bent across a steel wall" },
+    { src: "images/archive/sb-0171.jpg", alt: "Woman on her phone under a looping lamppost shadow" },
+    { src: "images/archive/sb-0268.jpg", alt: "Figure shadow cast long on mossy grass" },
+    { src: "images/archive/sb-0275.jpg", alt: "Spray shadow figure on an orange wall" },
+    { src: "images/archive/sb-0515.jpg", alt: "Flag shadow folded over a sidewalk" },
+    { src: "images/archive/sb-0581.jpg", alt: "Row of leaning shadows on asphalt" },
+    { src: "images/archive/sb-0589.jpg", alt: "Wheelchair drinker silhouette on tiles" },
+    { src: "images/archive/sb-0641.jpg", alt: "Chimney shadow slanting down a brick face" },
+    { src: "images/archive/sb-0644.jpg", alt: "Leaf shadows on an amber wall" },
   ],
 });
 
