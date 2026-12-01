@@ -26,13 +26,42 @@
   const head = document.createElement("div");
   head.className = "sheet-head";
   head.innerHTML =
-    '<div class="intro-title">' + coll.title + "</div>" +
-    '<p class="intro-text">' + coll.intro + "</p>";
+    '<div class="intro-title">' + coll.title +
+    '<button class="info-i" id="infoBtn" type="button" aria-label="About this collection">' +
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 11 L12 17"/><circle cx="12" cy="7.5" r="0.6" fill="currentColor"/></svg>' +
+    "</button></div>" +
+    '<div class="intro-tip" id="introTip" hidden><p>' + coll.intro + "</p></div>";
   sheet.appendChild(head);
+
+  const infoBtn = document.getElementById("infoBtn");
+  const introTip = document.getElementById("introTip");
+  infoBtn.addEventListener("mouseenter", () => { introTip.hidden = false; });
+  infoBtn.addEventListener("mouseleave", () => { introTip.hidden = true; });
+  infoBtn.addEventListener("click", (e) => { e.stopPropagation(); introTip.hidden = !introTip.hidden; });
+  document.addEventListener("click", (e) => {
+    if (!introTip.hidden && !introTip.contains(e.target) && e.target !== infoBtn) introTip.hidden = true;
+  });
 
   const grid = document.createElement("div");
   grid.className = "sheet-grid";
   sheet.appendChild(grid);
+
+  // Desktop grid-size slider: default / 5-across / 3-across
+  const sizer = document.createElement("div");
+  sizer.className = "grid-sizer";
+  sizer.innerHTML = '<input type="range" id="gridSize" min="0" max="2" step="1" value="0" aria-label="Thumbnail size">';
+  document.body.appendChild(sizer);
+  const sizeInput = sizer.querySelector("input");
+  function applySize(v) {
+    grid.classList.toggle("size-5", v === 1);
+    grid.classList.toggle("size-3", v === 2);
+    try { localStorage.setItem("lukeart-grid-size", String(v)); } catch (e) {}
+  }
+  sizeInput.addEventListener("input", () => applySize(parseInt(sizeInput.value, 10)));
+  try {
+    const saved = parseInt(localStorage.getItem("lukeart-grid-size"), 10);
+    if (saved === 1 || saved === 2) { sizeInput.value = String(saved); applySize(saved); }
+  } catch (e) {}
 
   // Build the grid in chunks so the first rows paint immediately,
   // even for the 686-photo Archive.

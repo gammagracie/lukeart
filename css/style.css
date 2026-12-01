@@ -49,7 +49,13 @@ a { text-decoration: none; color: inherit; }
   align-items: baseline;
   justify-content: space-between;
   gap: 24px;
-  padding: 28px 40px 22px;
+  padding: 22px 40px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 25;
+  background: rgba(96, 96, 96, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 .site-title {
@@ -172,13 +178,46 @@ a { text-decoration: none; color: inherit; }
 
 .sheet { padding: 10px 40px 30px; }
 
-.sheet-head { padding: 14px 0 26px; }
-
-.sheet-head .intro-title {
-  font-size: clamp(44px, 7vw, 96px);
+.sheet-head {
+  padding: 18px 0 22px;
+  text-align: center;
+  position: relative;
 }
 
-.sheet-head .intro-text { margin-top: calc(-0.45em + 20px); }
+.sheet-head .intro-title {
+  font-size: clamp(28px, 3.6vw, 52px);
+  color: rgba(0, 0, 0, 0.5);
+}
+
+/* little i that reveals the description */
+.info-i {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.75);
+  padding: 4px;
+  margin-left: 10px;
+  vertical-align: super;
+  line-height: 0;
+}
+.info-i svg { width: 17px; height: 17px; }
+.info-i:hover { color: var(--accent); }
+
+.intro-tip {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: calc(100% - 12px);
+  z-index: 15;
+  max-width: 520px;
+  width: calc(100% - 40px);
+  background: rgba(40, 40, 40, 0.96);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border-radius: 4px;
+  padding: 16px 20px;
+  text-align: left;
+}
+.intro-tip p { font-size: 14px; line-height: 1.7; color: rgba(255, 255, 255, 0.88); }
 
 .sheet-grid {
   display: grid;
@@ -230,6 +269,27 @@ a { text-decoration: none; color: inherit; }
 }
 
 .sheet-grid .cell:hover img { filter: none; opacity: 0.85; }
+
+/* grid size slider (desktop, sheet view only) */
+.grid-sizer {
+  position: fixed;
+  right: 18px;
+  bottom: 24px;
+  z-index: 20;
+}
+.grid-sizer input {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 22px;
+  height: 110px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+body.mode-carousel .grid-sizer { display: none; }
+@media (max-width: 720px) { .grid-sizer { display: none; } }
+
+.sheet-grid.size-5 { grid-template-columns: repeat(5, 1fr); }
+.sheet-grid.size-3 { grid-template-columns: repeat(3, 1fr); }
 
 /* mode switching: sheet by default, carousel after a click */
 
@@ -498,7 +558,6 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    position: relative;
   }
   .nav-toggle { display: block; margin-right: -10px; } /* icon sits 20px from the right edge */
   .site-nav {

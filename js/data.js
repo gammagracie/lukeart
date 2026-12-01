@@ -66,6 +66,7 @@ const COLLECTIONS = [
   {
     slug: "cars",
     title: "Wheels",
+    tags: "cars car truck trucks van vans vehicle",
     intro:
       "Parked, polished, dented, bombed in graffiti, loved past all reason. Chrome and " +
       "rust, fins and wire wheels, a Lincoln the color of the deli awning it parks under. " +
@@ -90,6 +91,28 @@ const COLLECTIONS = [
       { src: "images/picks/drop-51.jpg", origin: "WhatsApp Image 2026-11-10 at 22.05.03.jpeg", alt: "Kid in a rainbow hat dwarfed by a graffiti-bombed camper van in the rain" },
       { src: "images/picks/drop-52.jpg", origin: "WhatsApp Image 2026-11-10 at 22.04.50.jpeg", alt: "White work van on Eldridge Street editorialized in red spray paint" },
       { src: "images/picks/drop-54.jpg", origin: "WhatsApp Image 2026-11-10 at 22.03.23.jpeg", alt: "Cybertruck tagged in yellow bubble letters outside the projects" },
+      // origin: dropped 2026-12-01 as 67-84 (Instagram-size exports)
+      { src: "images/picks/drop-67.jpg", origin: "67.webp", alt: "Blue Cadillac's wire wheel and rain-beaded flank under night light" },
+      { src: "images/picks/drop-68.jpg", origin: "68.png", alt: "Snow-capped Ford Galaxie 500 rusting in a winter yard" },
+      { src: "images/picks/drop-69.jpg", origin: "69.png", alt: "TAURUS badge shining on a rusted-out red tailgate" },
+      { src: "images/picks/drop-70.jpg", origin: "70.png", alt: "Green Fairlane at the 1st Ave Laundry Center mural corner" },
+      { src: "images/picks/drop-71.jpg", origin: "71.png", alt: "White van wearing a blue question-mark face on Norfolk Street" },
+      { src: "images/picks/drop-72a.jpg", origin: "72.webp (1/3)", alt: "Yellow box truck painted with a giant chicken" },
+      { src: "images/picks/drop-72b.jpg", origin: "72.webp (2/3)", alt: "Retired red ambulance parked under the trees" },
+      { src: "images/picks/drop-72c.jpg", origin: "72.webp (3/3)", alt: "Mint green Jaguar XJ on a wet cobbled street" },
+      { src: "images/picks/drop-73.jpg", origin: "73.png", alt: "Green Fairlane in profile between a red crosswalk and a red building" },
+      { src: "images/picks/drop-74.jpg", origin: "74.png", alt: "Yodels delivery truck below a sunlit tenement wall" },
+      { src: "images/picks/drop-75.jpg", origin: "75.png", alt: "White camper van loaded to the roof with a ramp at the curb" },
+      { src: "images/picks/drop-76.jpg", origin: "76.png", alt: "Red hightop camper van with cream trim by the ballfield fence" },
+      { src: "images/picks/drop-77.jpg", origin: "77.png", alt: "Red van signed in one silver tag with a porthole window" },
+      { src: "images/picks/drop-78.jpg", origin: "78.png", alt: "Pit bull riding shotgun, leaning out the truck window" },
+      { src: "images/picks/drop-79a.jpg", origin: "79.webp (1/3)", alt: "Black Corvair coupe parked by the brownstone stoop" },
+      { src: "images/picks/drop-79b.jpg", origin: "79.webp (2/3)", alt: "Teal Toyota van with a roof ladder under scaffolding" },
+      { src: "images/picks/drop-79c.jpg", origin: "79.webp (3/3)", alt: "Red Chevy Express against a silver-screened storefront" },
+      { src: "images/picks/drop-80.jpg", origin: "80.png", alt: "Helmeted couple two-up on a vintage motorcycle in traffic" },
+      { src: "images/picks/drop-81.jpg", origin: "81.png", alt: "Road bike leaning by the Bernie-postered food cart" },
+      { src: "images/picks/drop-82.jpg", origin: "82.png", alt: "Blue Econoline van and an old Mercedes paired in a brick courtyard" },
+      { src: "images/picks/drop-84.jpg", origin: "84.png", alt: "Silver Jaguar 420G parked below an ivy-covered wall" },
     ],
   },
   {

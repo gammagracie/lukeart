@@ -18,7 +18,7 @@
         slug: c.slug,
         title: c.title,
         idx: k,
-        hay: ((im.alt || "") + " " + c.title).toLowerCase(),
+        hay: ((im.alt || "") + " " + c.title + " " + (c.tags || "")).toLowerCase(),
       });
     });
   }
