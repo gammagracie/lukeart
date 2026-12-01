@@ -15,6 +15,9 @@
   function thumbSrc(src) {
     return "images/thumbs/" + src.split("/").pop();
   }
+  function thumbSmSrc(src) {
+    return "images/thumbs-sm/" + src.split("/").pop();
+  }
 
   /* ---------- contact sheet (interim screen) ---------- */
 
@@ -27,52 +30,96 @@
 
   const grid = document.createElement("div");
   grid.className = "sheet-grid";
-  coll.images.forEach((im, k) => {
-    const cell = document.createElement("button");
-    cell.type = "button";
-    cell.className = "cell";
-    const img = document.createElement("img");
-    img.src = thumbSrc(im.src);
-    img.alt = im.alt || "";
-    img.loading = "lazy";
-    img.decoding = "async";
-    cell.appendChild(img);
-    cell.addEventListener("click", () => openCarousel(k));
-    grid.appendChild(cell);
-  });
   sheet.appendChild(grid);
 
-  /* ---------- carousel slides ---------- */
+  // Build the grid in chunks so the first rows paint immediately,
+  // even for the 686-photo Archive.
+  let gi = 0;
+  function buildGridChunk() {
+    const frag = document.createDocumentFragment();
+    const end = Math.min(gi + 60, coll.images.length);
+    for (; gi < end; gi++) {
+      const k = gi;
+      const im = coll.images[k];
+      const cell = document.createElement("button");
+      cell.type = "button";
+      cell.className = "cell";
+      const img = document.createElement("img");
+      img.src = thumbSmSrc(im.src);
+      img.srcset = thumbSmSrc(im.src) + " 240w, " + thumbSrc(im.src) + " 440w";
+      img.sizes = "(max-width: 720px) 28vw, 160px";
+      img.alt = im.alt || "";
+      img.loading = "lazy";
+      img.decoding = "async";
+      cell.appendChild(img);
+      cell.addEventListener("click", () => openCarousel(k));
+      frag.appendChild(cell);
+    }
+    grid.appendChild(frag);
+    if (gi < coll.images.length) setTimeout(buildGridChunk, 0);
+  }
+  buildGridChunk();
+
+  /* ---------- carousel (built only when first opened) ---------- */
 
   const slides = [];
-  for (const im of coll.images) {
-    const s = document.createElement("div");
-    s.className = "slide";
-    const img = document.createElement("img");
-    img.dataset.src = im.src;
-    img.alt = im.alt || "";
-    s.appendChild(img);
-    stage.appendChild(s);
-    slides.push(s);
-  }
-
-  /* ---------- thumbnail strip ---------- */
-
   const thumbs = [];
-  coll.images.forEach((im, k) => {
-    const t = document.createElement("button");
-    t.type = "button";
-    t.className = "strip-thumb";
-    const img = document.createElement("img");
-    img.src = thumbSrc(im.src);
-    img.alt = "";
-    img.loading = "lazy";
-    img.decoding = "async";
-    t.appendChild(img);
-    t.addEventListener("click", () => show(k));
-    strip.appendChild(t);
-    thumbs.push(t);
-  });
+  let built = false;
+  let stripObserver = null;
+
+  function buildCarousel() {
+    if (built) return;
+    built = true;
+
+    const sFrag = document.createDocumentFragment();
+    for (const im of coll.images) {
+      const s = document.createElement("div");
+      s.className = "slide";
+      const img = document.createElement("img");
+      img.dataset.src = im.src;
+      img.alt = im.alt || "";
+      s.appendChild(img);
+      sFrag.appendChild(s);
+      slides.push(s);
+    }
+    stage.appendChild(sFrag);
+
+    // Strip thumbs load only as they scroll into view.
+    stripObserver = ("IntersectionObserver" in window)
+      ? new IntersectionObserver((entries) => {
+          for (const e of entries) {
+            if (!e.isIntersecting) continue;
+            const img = e.target.querySelector("img[data-src]");
+            if (img) { img.src = img.dataset.src; img.removeAttribute("data-src"); }
+            stripObserver.unobserve(e.target);
+          }
+        }, { root: strip, rootMargin: "400px" })
+      : null;
+
+    const tFrag = document.createDocumentFragment();
+    coll.images.forEach((im, k) => {
+      const t = document.createElement("button");
+      t.type = "button";
+      t.className = "strip-thumb";
+      const img = document.createElement("img");
+      img.dataset.src = thumbSmSrc(im.src);
+      img.alt = "";
+      img.decoding = "async";
+      t.appendChild(img);
+      t.addEventListener("click", () => show(k));
+      tFrag.appendChild(t);
+      thumbs.push(t);
+      if (stripObserver) stripObserver.observe(t);
+    });
+    strip.appendChild(tFrag);
+
+    if (!stripObserver) {
+      thumbs.forEach((t) => {
+        const img = t.querySelector("img[data-src]");
+        if (img) { img.src = img.dataset.src; img.removeAttribute("data-src"); }
+      });
+    }
+  }
 
   /* ---------- state ---------- */
 
@@ -97,6 +144,7 @@
   }
 
   function openCarousel(n) {
+    buildCarousel();
     inCarousel = true;
     body.classList.add("mode-carousel");
     show(n);
@@ -140,5 +188,5 @@
 
   // Deep link (e.g. from search): ?i=N opens the carousel at that photo.
   const deep = parseInt(new URLSearchParams(location.search).get("i"), 10);
-  if (!isNaN(deep) && deep >= 0 && deep < slides.length) openCarousel(deep);
+  if (!isNaN(deep) && deep >= 0 && deep < coll.images.length) openCarousel(deep);
 })();

@@ -191,6 +191,9 @@ a { text-decoration: none; color: inherit; }
   aspect-ratio: 1 / 1;
   overflow: hidden;
   display: block;
+  /* skip layout/paint for offscreen cells (big win on the 686-cell Archive) */
+  content-visibility: auto;
+  contain-intrinsic-size: 160px 160px;
 }
 
 .sheet-grid .cell img {

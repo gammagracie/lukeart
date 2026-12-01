@@ -50,7 +50,10 @@
       a.href = "collection.html?c=" + encodeURIComponent(p.slug) + "&i=" + p.idx;
       a.title = p.alt + " (" + p.title + ")";
       const img = document.createElement("img");
-      img.src = thumbSrc(p.src);
+      const sm = "images/thumbs-sm/" + p.src.split("/").pop();
+      img.src = sm;
+      img.srcset = sm + " 240w, " + thumbSrc(p.src) + " 440w";
+      img.sizes = "(max-width: 720px) 28vw, 160px";
       img.alt = p.alt;
       img.loading = "lazy";
       img.decoding = "async";
