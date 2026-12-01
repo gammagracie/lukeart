@@ -31,6 +31,10 @@ const COLLECTIONS = [
       { src: "images/picks/drop-12.jpg", origin: "12.jpg", alt: "Man in a red shirt and flip-flops striding past the H&M corner" },
       { src: "images/picks/drop-13.jpg", origin: "13.jpg", alt: "Shirt-and-tie man checking his phone beside a green trash can on Fifth" },
       { src: "images/picks/drop-14.jpg", origin: "14.jpg", alt: "Summer crowd breaking around a woman in a sundress at the A|X corner" },
+      // origin: dropped 2026-12-01 as 18.jpg, 24.jpg, 34.jpg (no EXIF)
+      { src: "images/picks/drop-18.jpg", origin: "18.jpg", alt: "Tailor-shop window still life while a red dress blurs past outside" },
+      { src: "images/picks/drop-24.jpg", origin: "24.jpg", alt: "Smiling man in sunglasses carrying a bag of roses on First Avenue" },
+      { src: "images/picks/drop-34.jpg", origin: "34.jpg", alt: "Man in a gunmetal suit and bright blue shoes waiting with his camo bag" },
     ],
   },
   {
@@ -101,6 +105,17 @@ const COLLECTIONS = [
       // origin: dropped 2026-11-30 as 4.jpg, 5.jpg (no EXIF)
       { src: "images/picks/drop-04.jpg", origin: "4.jpg", alt: "Fluted column raking into shadow against deep blue dusk" },
       { src: "images/picks/drop-05.jpg", origin: "5.jpg", alt: "Looking up a lamplit fluted column to the cornice at dusk" },
+      // origin: dropped 2026-12-01 as 19-23, 26, 27, 31, 32, 33.jpg (no EXIF)
+      { src: "images/picks/drop-19.jpg", origin: "19.jpg", alt: "Haze-gold towers stacked into the light from a high window" },
+      { src: "images/picks/drop-20.jpg", origin: "20.jpg", alt: "White deco crown glowing between two dark Midtown slabs" },
+      { src: "images/picks/drop-21.jpg", origin: "21.jpg", alt: "Central Park's green seen down a canyon of haze-lit towers" },
+      { src: "images/picks/drop-22.jpg", origin: "22.jpg", alt: "The park rolling north under smog light between rooftops" },
+      { src: "images/picks/drop-23.jpg", origin: "23.jpg", alt: "Fifth Avenue canyon burning out in morning haze" },
+      { src: "images/picks/drop-26.jpg", origin: "26.jpg", alt: "Rooftop clock and a statue hailing the skyline from a roof" },
+      { src: "images/picks/drop-27.jpg", origin: "27.jpg", alt: "Empire State and the rooftop clock tower across the rooftops" },
+      { src: "images/picks/drop-31.jpg", origin: "31.jpg", alt: "Rooftop statue and clock under the Empire State's spire" },
+      { src: "images/picks/drop-32.jpg", origin: "32.jpg", alt: "Checkerboard housing blocks rising over summer trees" },
+      { src: "images/picks/drop-33.jpg", origin: "33.jpg", alt: "Red, white and yellow apartment slabs over the treeline" },
     ],
   },
   {
@@ -138,6 +153,12 @@ const COLLECTIONS = [
       { src: "images/archive/sb-0037.jpg", alt: "Sunset burning over a dark marsh horizon" },
       { src: "images/archive/sb-0360.jpg", alt: "Red sun setting over still marsh water" },
       { src: "images/archive/sb-0072.jpg", alt: "Golden sunset over an empty beach and distant pier" },
+      // origin: dropped 2026-12-01 as 17, 25, 28, 29, 30.jpg (no EXIF)
+      { src: "images/picks/drop-17.jpg", origin: "17.jpg", alt: "Backyard sunflowers grown past the roofline, their grower giving two thumbs up" },
+      { src: "images/picks/drop-25.jpg", origin: "25.jpg", alt: "Ivy swallowing a courtyard wall above the fire-escape rails" },
+      { src: "images/picks/drop-28.jpg", origin: "28.jpg", alt: "Green wall of ivy falling to a hidden brick courtyard" },
+      { src: "images/picks/drop-29.jpg", origin: "29.jpg", alt: "Ivy-covered tenement leaning over the courtyard garden below" },
+      { src: "images/picks/drop-30.jpg", origin: "30.jpg", alt: "Ivy hanging over a wall like a green curtain under the roofline" },
     ],
   },
 ];
@@ -214,6 +235,8 @@ COLLECTIONS.push({
     // origin: dropped 2026-11-30 as 6.jpg, 8.jpg (no EXIF)
     { src: "images/picks/drop-06.jpg", origin: "6.jpg", alt: "Two boys in matching orange plaid shirts posing on a dusty lane" },
     { src: "images/picks/drop-08.jpg", origin: "8.jpg", alt: "Crescent moon over a lamplit backyard fence at dusk" },
+    // origin: dropped 2026-12-01 as 15.jpg (no EXIF)
+    { src: "images/picks/drop-15.jpg", origin: "15.jpg", alt: "Strip-mall parking lot going blue at dusk under lamp flare" },
   ],
 });
 
