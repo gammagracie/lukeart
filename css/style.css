@@ -41,16 +41,17 @@ a { text-decoration: none; color: inherit; }
 }
 
 .site-title {
-  font-family: var(--franklin);
-  font-weight: 600;
+  font-family: var(--didot);
+  font-weight: 400;
   font-size: clamp(30px, 7vw, 51px);
-  letter-spacing: 0.08em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--logo);
   white-space: nowrap;
 }
 
 .site-title .crumb {
+  font-family: var(--franklin);
   color: var(--paper);
   font-weight: 400;
   font-size: 17px;
