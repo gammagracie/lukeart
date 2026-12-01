@@ -167,7 +167,7 @@ a { text-decoration: none; color: inherit; }
 
 /* ---------- contact sheet (interim screen) ---------- */
 
-.sheet { padding: 10px 40px 70px; }
+.sheet { padding: 10px 40px 30px; }
 
 .sheet-head { padding: 14px 0 26px; }
 
@@ -175,7 +175,7 @@ a { text-decoration: none; color: inherit; }
   font-size: clamp(44px, 7vw, 96px);
 }
 
-.sheet-head .intro-text { margin-top: -0.45em; }
+.sheet-head .intro-text { margin-top: calc(-0.45em + 20px); }
 
 .sheet-grid {
   display: grid;
@@ -209,10 +209,33 @@ a { text-decoration: none; color: inherit; }
 
 /* mode switching: sheet by default, carousel after a click */
 
-.stage, .strip { display: none; }
+body:not(.mode-carousel) .stage,
+body:not(.mode-carousel) .strip,
+body:not(.mode-carousel) .stage-footer { display: none; }
 body.mode-carousel .sheet { display: none; }
 body.mode-carousel .stage { display: flex; }
 body.mode-carousel .strip { display: flex; }
+
+/* carousel fills exactly one viewport: arrows 100px and footer 25px from the bottom */
+body.mode-carousel {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+body.mode-carousel .stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: auto;
+}
+body.mode-carousel .stage-footer { padding: 10px 40px 25px; }
+body.mode-carousel .arrow {
+  position: fixed;
+  top: auto;
+  bottom: 100px;
+  transform: none;
+}
 
 .back-to-sheet {
   background: none;
@@ -238,6 +261,10 @@ body.mode-carousel .back-to-sheet { display: inline; }
   scrollbar-width: thin;
   scrollbar-color: rgba(0,0,0,0.35) transparent;
 }
+
+/* center the strip when it's narrower than the screen; still scrolls when longer */
+.strip-thumb:first-child { margin-left: auto; }
+.strip-thumb:last-child { margin-right: auto; }
 
 .strip-thumb {
   flex: 0 0 auto;
