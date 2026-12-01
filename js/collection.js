@@ -162,6 +162,74 @@
     }
   }
 
+  /* ---------- zoom (carousel, desktop) ---------- */
+
+  const zoomer = document.createElement("div");
+  zoomer.className = "zoom-sizer";
+  zoomer.innerHTML = '<input type="range" id="zoomLevel" min="100" max="300" step="2" value="100" aria-label="Zoom">';
+  document.body.appendChild(zoomer);
+  const zoomInput = zoomer.querySelector("input");
+
+  let zoom = 1, panX = 0, panY = 0;
+
+  function currentMedia() {
+    const s = slides[i];
+    return s && s.querySelector("img, video");
+  }
+
+  function applyZoom() {
+    const m = currentMedia();
+    if (!m) return;
+    // Keep the pan within the zoomed image.
+    const limX = (m.clientWidth * (zoom - 1)) / 2;
+    const limY = (m.clientHeight * (zoom - 1)) / 2;
+    panX = Math.max(-limX, Math.min(limX, panX));
+    panY = Math.max(-limY, Math.min(limY, panY));
+    m.style.transform = zoom > 1
+      ? "translate(" + panX + "px," + panY + "px) scale(" + zoom + ")"
+      : "";
+    slides[i].classList.toggle("zoomed", zoom > 1);
+  }
+
+  function resetZoom() {
+    if (zoom !== 1 || panX || panY) {
+      const m = currentMedia();
+      if (m) m.style.transform = "";
+      if (slides[i]) slides[i].classList.remove("zoomed", "panning");
+    }
+    zoom = 1; panX = 0; panY = 0;
+    zoomInput.value = "100";
+  }
+
+  zoomInput.addEventListener("input", () => {
+    zoom = parseInt(zoomInput.value, 10) / 100;
+    applyZoom();
+  });
+  // Arrow keys always change photos, never nudge the slider.
+  zoomInput.addEventListener("keydown", (e) => e.preventDefault());
+  zoomInput.addEventListener("pointerup", () => zoomInput.blur());
+
+  // Drag to pan while zoomed in.
+  let panStart = null;
+  stage.addEventListener("pointerdown", (e) => {
+    if (zoom <= 1) return;
+    const m = currentMedia();
+    if (!m || e.target !== m) return;
+    panStart = { x: e.clientX - panX, y: e.clientY - panY };
+    slides[i].classList.add("panning");
+    e.preventDefault();
+  });
+  window.addEventListener("pointermove", (e) => {
+    if (!panStart) return;
+    panX = e.clientX - panStart.x;
+    panY = e.clientY - panStart.y;
+    applyZoom();
+  });
+  window.addEventListener("pointerup", () => {
+    panStart = null;
+    if (slides[i]) slides[i].classList.remove("panning");
+  });
+
   /* ---------- state ---------- */
 
   let i = 0;
@@ -175,6 +243,7 @@
   }
 
   function show(n) {
+    resetZoom();
     i = (n + slides.length) % slides.length;
     slides.forEach((s, k) => {
       s.classList.toggle("current", k === i);
@@ -195,6 +264,7 @@
   }
 
   function backToSheet() {
+    resetZoom();
     inCarousel = false;
     body.classList.remove("mode-carousel");
     window.scrollTo(0, 0);
@@ -215,7 +285,7 @@
     if (touchX === null || !inCarousel) { touchX = null; return; }
     const dx = e.changedTouches[0].clientX - touchX;
     const dy = e.changedTouches[0].clientY - touchY;
-    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) show(i + (dx < 0 ? 1 : -1));
+    if (zoom === 1 && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) show(i + (dx < 0 ? 1 : -1));
     touchX = null;
   }, { passive: true });
 

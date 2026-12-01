@@ -312,6 +312,29 @@ a { text-decoration: none; color: inherit; }
 body.mode-carousel .grid-sizer { display: none; }
 @media (max-width: 720px) { .grid-sizer { display: none; } }
 
+/* zoom slider (desktop, carousel view only) — same look as the grid sizer */
+.zoom-sizer {
+  position: fixed;
+  right: 18px;
+  bottom: 24px;
+  z-index: 20;
+  display: none;
+}
+.zoom-sizer input {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 22px;
+  height: 110px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+body.mode-carousel .zoom-sizer { display: block; }
+@media (max-width: 720px) { .zoom-sizer { display: none !important; } }
+
+.slide.zoomed { overflow: hidden; }
+.slide.zoomed img, .slide.zoomed video { cursor: grab; }
+.slide.zoomed.panning img, .slide.zoomed.panning video { cursor: grabbing; transition: none; }
+
 .sheet-grid.size-5 { grid-template-columns: repeat(5, 1fr); }
 .sheet-grid.size-3 { grid-template-columns: repeat(3, 1fr); }
 
