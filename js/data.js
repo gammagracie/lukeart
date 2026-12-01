@@ -76,6 +76,8 @@ const COLLECTIONS = [
       { src: "images/picks/lp-0257.jpg", alt: "Red pickup catching sun between Midtown towers" },
       { src: "images/picks/lp-0721.jpg", alt: "Graffiti-bombed van in the snow reading While You Sleep" },
       { src: "images/picks/lp-1462.jpg", alt: "Van buried in graffiti glowing under a streetlamp at night" },
+      // origin: dropped 2026-12-01 as 35.jpg (no EXIF)
+      { src: "images/picks/drop-35.jpg", origin: "35.jpg", alt: "Brown Arctic Air van with its ladder rack rolling up a fresh-paved avenue" },
     ],
   },
   {
@@ -116,6 +118,10 @@ const COLLECTIONS = [
       { src: "images/picks/drop-31.jpg", origin: "31.jpg", alt: "Rooftop statue and clock under the Empire State's spire" },
       { src: "images/picks/drop-32.jpg", origin: "32.jpg", alt: "Checkerboard housing blocks rising over summer trees" },
       { src: "images/picks/drop-33.jpg", origin: "33.jpg", alt: "Red, white and yellow apartment slabs over the treeline" },
+      // origin: dropped 2026-12-01 as 40, 45, 47.jpg (no EXIF)
+      { src: "images/picks/drop-40.jpg", origin: "40.jpg", alt: "Katz's corner sign under a sky full of distant helicopters" },
+      { src: "images/picks/drop-45.jpg", origin: "45.jpg", alt: "Broadway falling into shadow on the way downtown at dusk" },
+      { src: "images/picks/drop-47.jpg", origin: "47.jpg", alt: "Low sun pouring gold across an emptied avenue" },
     ],
   },
   {
@@ -159,6 +165,8 @@ const COLLECTIONS = [
       { src: "images/picks/drop-28.jpg", origin: "28.jpg", alt: "Green wall of ivy falling to a hidden brick courtyard" },
       { src: "images/picks/drop-29.jpg", origin: "29.jpg", alt: "Ivy-covered tenement leaning over the courtyard garden below" },
       { src: "images/picks/drop-30.jpg", origin: "30.jpg", alt: "Ivy hanging over a wall like a green curtain under the roofline" },
+      // origin: dropped 2026-12-01 as 44.jpg (no EXIF)
+      { src: "images/picks/drop-44.jpg", origin: "44.jpg", alt: "Brick path winding through a shaded community garden" },
     ],
   },
 ];
@@ -210,6 +218,28 @@ COLLECTIONS.push({
     // origin: dropped 2026-11-30 as 9.jpg, 10.jpg (no EXIF)
     { src: "images/picks/drop-09.jpg", origin: "9.jpg", alt: "Social Network subway poster with scratched-out eyes and a Moustache tag" },
     { src: "images/picks/drop-10.jpg", origin: "10.jpg", alt: "Nikita poster given a cursive moustache and blacked-out eyes" },
+    // origin: dropped 2026-12-01 as 46.jpg (no EXIF)
+    { src: "images/picks/drop-46.jpg", origin: "46.jpg", alt: "ROA's giant sleeping rat painted on a stoop wall" },
+  ],
+});
+
+COLLECTIONS.push({
+  slug: "five-alarm",
+  title: "Five Alarm",
+  intro:
+    "Ladders, hoses, helicopters, half the neighborhood out on the avenue. One East " +
+    "Village afternoon when the scaffolded corner caught and the sky went gray — " +
+    "watched from the street and from every balcony on the clock-tower block. " +
+    "Everyone got out; the cameras stayed up.",
+  // origin: dropped 2026-12-01 as 36-39, 41-43.jpg (no EXIF)
+  images: [
+    { src: "images/picks/drop-36.jpg", origin: "36.jpg", alt: "Tower ladders raised over the burning scaffolded corner as the crowd watches" },
+    { src: "images/picks/drop-37.jpg", origin: "37.jpg", alt: "Smoke pouring off the cornice above the fire escapes" },
+    { src: "images/picks/drop-38.jpg", origin: "38.jpg", alt: "Fire trucks and ladders filling the avenue below the clock tower" },
+    { src: "images/picks/drop-39.jpg", origin: "39.jpg", alt: "Bystanders crossing between the fire trucks under blue sky" },
+    { src: "images/picks/drop-41.jpg", origin: "41.jpg", alt: "Police helicopter circling the smoking clock-tower block" },
+    { src: "images/picks/drop-42.jpg", origin: "42.jpg", alt: "Ambulances staged down the avenue as a cyclist threads through" },
+    { src: "images/picks/drop-43.jpg", origin: "43.jpg", alt: "Crowd in the street watching the smoke roll over the tenements" },
   ],
 });
 
