@@ -94,7 +94,7 @@ a { text-decoration: none; color: inherit; }
   font-family: var(--didot);
   font-weight: 400;
   font-size: clamp(44px, 7.4vw, 92px);
-  line-height: 200%;
+  line-height: 170%;
   letter-spacing: 0.015em;
   text-transform: uppercase;
   color: var(--ink);
