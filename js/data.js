@@ -203,6 +203,6 @@ if (typeof ARCHIVE !== "undefined") {
     intro:
       "Everything. Six hundred and eighty-six photographs from @sonyblockbuster, " +
       "newest first — the whole roll, uncurated. Start walking.",
-    images: ARCHIVE.map((src) => ({ src, alt: "Photograph by Luke Mathews" })),
+    images: ARCHIVE.map((a) => ({ src: a.src, alt: a.alt || "Photograph by Luke Mathews" })),
   });
 }

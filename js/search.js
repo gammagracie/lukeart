@@ -8,10 +8,9 @@
   const label = document.getElementById("indexLabel");
   if (!input) return;
 
-  // Flat index of every curated photo (skip the Archive's generic captions).
+  // Flat index of every photo on the site, Archive included.
   const PHOTOS = [];
   for (const c of COLLECTIONS) {
-    if (c.slug === "archive") continue;
     c.images.forEach((im, k) => {
       PHOTOS.push({
         src: im.src,
