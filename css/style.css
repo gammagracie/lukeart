@@ -379,14 +379,15 @@ body.mode-carousel .back-to-sheet { display: inline; }
   border: none;
   cursor: pointer;
   color: var(--paper);
-  padding: 18px;
+  padding: 18px 0;
   line-height: 0;
 }
 
 .arrow:hover { color: var(--accent); }
 .arrow svg { width: 30px; height: 70px; display: block; }
-.arrow.prev { left: 50px; }
-.arrow.next { right: 50px; }
+/* aligned with the header's 40px side gutters (logo / search icon) */
+.arrow.prev { left: 40px; }
+.arrow.next { right: 40px; }
 
 /* footer strip on collection pages */
 
