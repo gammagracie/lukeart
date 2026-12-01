@@ -3,7 +3,7 @@
 const COLLECTIONS = [
   {
     slug: "people",
-    title: "City Folks",
+    title: "CITY FOLKS",
     intro:
       "Unposed and natural, going about life — observing, being observed, forgotten " +
       "and memorable. Standing, sitting, flexing, busy, bored, oblivious, " +
@@ -43,7 +43,7 @@ const COLLECTIONS = [
   },
   {
     slug: "found",
-    title: "Left Behind",
+    title: "LEFT BEHIND",
     intro:
       "Dropped, dumped, locked up, left out, missed and never missed. A kid's bike under " +
       "a note that says miss you, mannequin legs in trash bags, one orange shopping cart " +
@@ -65,7 +65,7 @@ const COLLECTIONS = [
   },
   {
     slug: "cars",
-    title: "Wheels",
+    title: "WHEELS",
     tags: "cars car truck trucks van vans vehicle",
     intro:
       "Parked, polished, dented, bombed in graffiti, loved past all reason. Chrome and " +
@@ -117,7 +117,7 @@ const COLLECTIONS = [
   },
   {
     slug: "city-light",
-    title: "City Lights",
+    title: "CITY LIGHTS",
     intro:
       "Neon, sodium, headlights, dusk. Wet streets, long exposures, a marquee heart in an " +
       "empty theater, the Empire State burning through weather. This is the city after " +
@@ -166,7 +166,7 @@ const COLLECTIONS = [
   },
   {
     slug: "wild",
-    title: "Wild",
+    title: "WILD",
     intro:
       "Wheeling, perching, crawling, blooming, showing off. Pigeons running the sky, a " +
       "gecko on the glass, ants on their deadline, a peacock like it invented color. " +
@@ -217,7 +217,7 @@ const COLLECTIONS = [
 
 COLLECTIONS.push({
   slug: "underground",
-  title: "Underground",
+  title: "UNDERGROUND",
   intro:
     "Waiting, reading, dozing, folded into winter coats, passing through. Wooden benches, " +
     "white tile, fluorescent light, trains going by so fast they turn to weather. Years " +
@@ -242,7 +242,7 @@ COLLECTIONS.push({
 
 COLLECTIONS.push({
   slug: "walls",
-  title: "Walls",
+  title: "WALLS",
   intro:
     "Sprayed, pasted, tiled, stenciled, whitewashed over and started again. Mosaic faces, " +
     "spray-paint prophets, a jellyfish on wet asphalt, RAMBO in bubble letters. The city " +
@@ -270,7 +270,7 @@ COLLECTIONS.push({
 
 COLLECTIONS.push({
   slug: "five-alarm",
-  title: "Five Alarm",
+  title: "FIVE ALARM",
   intro:
     "Ladders, hoses, helicopters, half the neighborhood out on the avenue. One East " +
     "Village afternoon when the scaffolded corner caught and the sky went gray — " +
@@ -290,7 +290,7 @@ COLLECTIONS.push({
 
 COLLECTIONS.push({
   slug: "travels",
-  title: "Travels",
+  title: "TRAVELS",
   intro:
     "Coves, motels, boardwalks, barns, deserts. A hoop nailed to weathered wood, a motel " +
     "up to its knees in floodwater, the Steel Pier lit up at night, one figure crossing " +
@@ -320,7 +320,7 @@ COLLECTIONS.push({
 
 COLLECTIONS.push({
   slug: "shadows",
-  title: "Shadows",
+  title: "SHADOWS",
   intro:
     "Cast, thrown, stretched, borrowed. Lampposts turned to fishhooks, flags folded " +
     "over the sidewalk, a self-portrait the wind keeps restyling. The city's other " +
@@ -349,7 +349,7 @@ COLLECTIONS.push({
 if (typeof ARCHIVE !== "undefined") {
   COLLECTIONS.push({
     slug: "archive",
-    title: "Archive",
+    title: "ARCHIVE",
     intro:
       "Shot, kept, posted, pulled, every one of them. Six hundred and eighty-six " +
       "photographs from @sonyblockbuster, newest first — the whole roll, uncurated. " +
