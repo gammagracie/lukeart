@@ -173,6 +173,28 @@ COLLECTIONS.push({
   ],
 });
 
+COLLECTIONS.push({
+  slug: "travels",
+  title: "Travels",
+  intro:
+    "Sometimes the city lets him leave. A basketball hoop on a barn, a motel up to its " +
+    "knees in floodwater, a cove the color of a swimming pool, the Steel Pier lit up at " +
+    "night, one figure crossing a desert. Proof the eye travels with him.",
+  images: [
+    { src: "images/picks/lp-0006.jpg", alt: "Basketball hoop nailed to a weathered barn against the treeline" },
+    { src: "images/picks/lp-0007.jpg", alt: "Back of a semi trailer catching gold light on the highway at dusk" },
+    { src: "images/picks/lp-0017.jpg", alt: "Empty bench facing the sea on a coastal road" },
+    { src: "images/picks/lp-0019.jpg", alt: "Panorama of a turquoise cove ringed with pines" },
+    { src: "images/picks/lp-0033.jpg", alt: "Travel Inn sign over a flooded motel parking lot" },
+    { src: "images/picks/lp-0111.jpg", alt: "Lit Hostess outlet store alone in the night" },
+    { src: "images/picks/lp-0142.jpg", alt: "Sunset raking across an empty strip-mall parking lot" },
+    { src: "images/picks/lp-0202.jpg", alt: "Marina and piers under big clouds in San Francisco" },
+    { src: "images/picks/lp-0703.jpg", alt: "Verrazzano bridge fading into fog over gray water" },
+    { src: "images/picks/lp-1374.jpg", alt: "Steel Pier ferris wheel lit against the boardwalk night" },
+    { src: "images/picks/lp-1389.jpg", alt: "Lone figure walking a cracked desert flat toward the mountains" },
+  ],
+});
+
 // Full archive pulled from @sonyblockbuster (private account), newest first.
 if (typeof ARCHIVE !== "undefined") {
   COLLECTIONS.push({

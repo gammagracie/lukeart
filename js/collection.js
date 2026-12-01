@@ -112,6 +112,20 @@
   document.getElementById("prevBtn").addEventListener("click", () => show(i - 1));
   backBtn.addEventListener("click", backToSheet);
 
+  // Swipe to change slides (mobile)
+  let touchX = null, touchY = null;
+  stage.addEventListener("touchstart", (e) => {
+    touchX = e.touches[0].clientX;
+    touchY = e.touches[0].clientY;
+  }, { passive: true });
+  stage.addEventListener("touchend", (e) => {
+    if (touchX === null || !inCarousel) { touchX = null; return; }
+    const dx = e.changedTouches[0].clientX - touchX;
+    const dy = e.changedTouches[0].clientY - touchY;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) show(i + (dx < 0 ? 1 : -1));
+    touchX = null;
+  }, { passive: true });
+
   document.addEventListener("keydown", (e) => {
     if (!inCarousel) {
       if (e.key === "Escape") location.href = "index.html";

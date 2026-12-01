@@ -1,29 +1,10 @@
 /* LUKE MATHEWS — photography portfolio
    Layout study: jaymaisel.com (gray ground, Didot index, Franklin Gothic chrome) */
 
-/* Version 2 faces: The New Yorker pairing */
+/* Display face: NY Irvin (the black collection titles); everything else Figtree */
 @font-face {
   font-family: "NY Irvin";
   src: url("../fonts/NYIrvin.ttf") format("truetype");
-  font-display: swap;
-}
-@font-face {
-  font-family: "ACaslon";
-  src: url("../fonts/ACaslonPro-Regular.otf") format("opentype");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "ACaslon";
-  src: url("../fonts/ACaslonPro-Italic.otf") format("opentype");
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "ACaslon";
-  src: url("../fonts/ACaslonPro-Semibold.otf") format("opentype");
-  font-weight: 600;
   font-display: swap;
 }
 
@@ -33,7 +14,8 @@
   --paper: #ffffff;
   --accent: #f8e71c;   /* count yellow */
   --logo: #66bef9;     /* light blue */
-  --didot: "Figtree", "Helvetica Neue", Arial, sans-serif;
+  --royal: #4169e1;    /* mobile arrows */
+  --didot: "NY Irvin", Georgia, serif;
   --franklin: "Figtree", "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -61,7 +43,7 @@ a { text-decoration: none; color: inherit; }
 .site-title {
   font-family: var(--franklin);
   font-weight: 600;
-  font-size: 17px;
+  font-size: clamp(30px, 7vw, 51px);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--logo);
@@ -71,6 +53,7 @@ a { text-decoration: none; color: inherit; }
 .site-title .crumb {
   color: var(--paper);
   font-weight: 400;
+  font-size: 17px;
   text-transform: none;
   letter-spacing: 0.02em;
 }
@@ -109,10 +92,10 @@ a { text-decoration: none; color: inherit; }
 .collection-index a.coll {
   display: block;
   font-family: var(--didot);
-  font-weight: 800;
+  font-weight: 400;
   font-size: clamp(44px, 7.4vw, 92px);
-  line-height: 0.96;
-  letter-spacing: 0.005em;
+  line-height: 200%;
+  letter-spacing: 0.015em;
   text-transform: uppercase;
   color: var(--ink);
   width: fit-content;
@@ -268,9 +251,10 @@ body.mode-carousel .back-to-sheet { display: inline; }
 
 .intro-title {
   font-family: var(--didot);
-  font-weight: 800;
+  font-weight: 400;
   font-size: clamp(54px, 9vw, 120px);
-  line-height: 0.94;
+  line-height: 1.02;
+  letter-spacing: 0.015em;
   text-transform: uppercase;
   color: rgba(0, 0, 0, 0.18);
   user-select: none;
@@ -347,81 +331,79 @@ body.mode-carousel .back-to-sheet { display: inline; }
 
 .page-body h2 {
   font-family: var(--didot);
-  font-weight: 800;
+  font-weight: 400;
   font-size: clamp(40px, 6vw, 72px);
   text-transform: uppercase;
   color: var(--ink);
-  line-height: 0.96;
+  line-height: 1.02;
+  letter-spacing: 0.015em;
   margin-bottom: 24px;
 }
 
 .page-body a { color: var(--accent); }
 
-/* ---------- version 2: New Yorker ---------- */
+/* ---------- hamburger (mobile nav) ---------- */
 
-:root[data-font="ny"] body { font-family: "ACaslon", Georgia, serif; }
-
-:root[data-font="ny"] .site-title {
-  font-family: "NY Irvin", serif;
-  font-weight: 400;
-  font-size: 21px;
-  letter-spacing: 0.05em;
-}
-
-:root[data-font="ny"] .site-nav a,
-:root[data-font="ny"] .index-label,
-:root[data-font="ny"] .stage-footer,
-:root[data-font="ny"] .continue-btn,
-:root[data-font="ny"] .font-toggle {
-  font-family: "ACaslon", Georgia, serif;
-  font-size: 14px;
-  letter-spacing: 0.04em;
-}
-
-:root[data-font="ny"] .collection-index a.coll,
-:root[data-font="ny"] .intro-title,
-:root[data-font="ny"] .page-body h2 {
-  font-family: "NY Irvin", serif;
-  font-weight: 400;
-  letter-spacing: 0.015em;
-  line-height: 1.02;
-}
-
-:root[data-font="ny"] .collection-index a.coll sup {
-  font-family: "ACaslon", Georgia, serif;
-  font-style: italic;
-}
-
-:root[data-font="ny"] .intro-text,
-:root[data-font="ny"] .page-body {
-  font-family: "ACaslon", Georgia, serif;
-  font-size: 16.5px;
-}
-
-/* header font toggle */
-.font-toggle {
+.nav-toggle {
+  display: none;
   background: none;
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  border-radius: 3px;
-  color: var(--paper);
-  font-family: var(--franklin);
-  font-size: 11px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 4px 9px;
+  border: none;
   cursor: pointer;
+  padding: 10px;
+  z-index: 30;
 }
-.font-toggle:hover { color: var(--accent); border-color: var(--accent); }
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--paper);
+  margin: 5px 0;
+  transition: transform 220ms ease, opacity 160ms ease;
+}
+
+body.nav-open .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+body.nav-open .nav-toggle span:nth-child(2) { opacity: 0; }
+body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ---------- small screens ---------- */
 
 @media (max-width: 720px) {
-  .site-header { padding: 20px 20px 14px; flex-direction: column; gap: 10px; }
+  .site-header {
+    padding: 16px 20px 12px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+  }
+  .nav-toggle { display: block; }
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    flex-direction: column;
+    gap: 0;
+    background: var(--bg);
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 14px 24px rgba(0, 0, 0, 0.25);
+  }
+  body.nav-open .site-nav { display: flex; }
+  .site-nav a {
+    padding: 15px 20px;
+    font-size: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
   .index-label { padding: 18px 20px 8px; }
   .collection-index { padding: 0 20px 60px; }
-  .slide { padding: 0 54px 20px; }
-  .arrow.prev { left: 2px; }
-  .arrow.next { right: 2px; }
+  .collection-index a.coll { font-size: 9.5vw; }
+  .slide { padding: 0 48px 20px; }
+  .arrow { color: var(--royal); }
+  .arrow:hover { color: var(--paper); }
+  .arrow.prev { left: 15px; padding: 10px 0; }
+  .arrow.next { right: 15px; padding: 10px 0; }
   .stage { height: calc(100vh - 280px); }
   .stage-footer { padding: 12px 20px 22px; }
   .sheet { padding: 6px 20px 50px; }
