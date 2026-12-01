@@ -158,12 +158,24 @@ a { text-decoration: none; color: inherit; }
   line-height: 1.45;
   letter-spacing: 0.005em;
   text-transform: uppercase;
-  color: var(--ink);
+  /* brushed-metal light gray */
+  color: #c7c7c7;
+  background: linear-gradient(172deg, #f1f1f1 0%, #c2c2c2 30%, #8e8e8e 48%, #e0e0e0 62%, #9a9a9a 85%, #c9c9c9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   width: fit-content;
-  transition: color 120ms ease;
 }
 
-.collection-index a.coll:hover { color: var(--paper); }
+.collection-index a.coll:hover {
+  background: linear-gradient(172deg, #ffffff 0%, #e8e8e8 40%, #bdbdbd 55%, #ffffff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.collection-index a.coll sup {
+  -webkit-text-fill-color: var(--accent);
+}
 
 .collection-index a.coll sup {
   font-family: var(--franklin);
@@ -187,8 +199,15 @@ a { text-decoration: none; color: inherit; }
 
 .sheet-head .intro-title {
   font-size: clamp(28px, 3.6vw, 52px);
-  color: rgba(0, 0, 0, 0.5);
+  color: #c7c7c7;
+  background: linear-gradient(172deg, #f1f1f1 0%, #c2c2c2 30%, #8e8e8e 48%, #e0e0e0 62%, #9a9a9a 85%, #c9c9c9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
+
+.sheet-head .info-i { -webkit-text-fill-color: rgba(255, 255, 255, 0.75); }
+.sheet-head .info-i:hover { -webkit-text-fill-color: var(--accent); }
 
 /* little i that reveals the description */
 .info-i {
