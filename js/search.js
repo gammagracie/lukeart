@@ -66,6 +66,7 @@
   const bar = document.querySelector(".search-bar");
   const toggle = document.getElementById("searchToggle");
   function openSearch() {
+    document.body.classList.remove("nav-open");
     bar.hidden = false;
     input.focus();
   }

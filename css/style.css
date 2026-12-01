@@ -13,7 +13,7 @@
   --ink: #000000;
   --paper: #ffffff;
   --accent: #2fc6b4;   /* teal */
-  --logo: #f2a38e;     /* light pinky salmon */
+  --logo: #2fc6b4;     /* teal, same as the counts */
   --royal: #4169e1;    /* mobile arrows */
   --didot: "NY Irvin", Georgia, serif;
   --franklin: "Figtree", "Helvetica Neue", Arial, sans-serif;
@@ -124,6 +124,7 @@ a { text-decoration: none; color: inherit; }
 }
 .search-toggle svg { width: 17px; height: 17px; }
 .search-toggle:hover { color: var(--accent); opacity: 1; }
+.search-toggle .search-label { display: none; }
 
 .search-results { padding: 0 40px 80px; }
 
@@ -580,9 +581,19 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   }
   .site-nav .search-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     padding: 15px 20px;
     text-align: left;
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    line-height: 1;
+  }
+  .site-nav .search-toggle .search-label {
+    display: inline;
+    font-family: var(--franklin);
+    font-size: 15px;
+    letter-spacing: 0.06em;
   }
   .collection-index a.coll { font-size: 9.5vw; line-height: 1.5; }
   .index-label { padding: 18px 20px 8px; }
