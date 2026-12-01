@@ -375,13 +375,13 @@ body.mode-carousel .back-to-sheet { display: inline; }
   background: none;
   border: none;
   cursor: pointer;
-  color: var(--accent);
+  color: var(--paper);
   padding: 18px;
   line-height: 0;
 }
 
-.arrow:hover { color: var(--paper); }
-.arrow svg { width: 34px; height: 34px; display: block; }
+.arrow:hover { color: var(--accent); }
+.arrow svg { width: 30px; height: 70px; display: block; }
 .arrow.prev { left: 18px; }
 .arrow.next { right: 18px; }
 
@@ -488,8 +488,6 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
   .search-bar { padding: 14px 20px 0; }
   .search-results { padding: 0 20px 60px; }
   .slide { padding: 0 48px 20px; }
-  .arrow { color: var(--royal); }
-  .arrow:hover { color: var(--paper); }
   .arrow.prev { left: 15px; padding: 10px 0; }
   .arrow.next { right: 15px; padding: 10px 0; }
   .stage { height: calc(100vh - 280px); }
