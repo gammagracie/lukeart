@@ -3,7 +3,6 @@
   const coll = COLLECTIONS.find((c) => c.slug === slug) || COLLECTIONS[0];
 
   document.title = coll.title + " – Luke Mathews";
-  document.getElementById("crumb").textContent = " › " + coll.title;
 
   const body = document.body;
   const sheet = document.getElementById("sheet");

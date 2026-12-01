@@ -457,7 +457,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
     justify-content: space-between;
     position: relative;
   }
-  .nav-toggle { display: block; }
+  .nav-toggle { display: block; margin-right: -10px; } /* icon sits 20px from the right edge */
   .site-nav {
     display: none;
     position: absolute;
