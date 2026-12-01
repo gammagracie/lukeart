@@ -208,6 +208,27 @@ a { text-decoration: none; color: inherit; }
   transition: filter 140ms ease, opacity 140ms ease;
 }
 
+/* play badge on video cells */
+.sheet-grid .cell { position: relative; }
+.sheet-grid .cell.is-video::after {
+  content: "\25B6";
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  color: var(--paper);
+  font-size: 13px;
+  line-height: 1;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+.slide video {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+  box-shadow: 0 2px 24px rgba(0, 0, 0, 0.25);
+}
+
 .sheet-grid .cell:hover img { filter: none; opacity: 0.85; }
 
 /* mode switching: sheet by default, carousel after a click */

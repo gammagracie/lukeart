@@ -37,6 +37,7 @@ const COLLECTIONS = [
       { src: "images/picks/drop-34.jpg", origin: "34.jpg", alt: "Man in a gunmetal suit and bright blue shoes waiting with his camo bag" },
       // origin: dropped 2026-12-01 as 49.jpg, 50.jpg (no EXIF)
       { src: "images/picks/drop-50.jpg", origin: "50.jpg", alt: "Diane Keaton in her hat laughing beside a truck's liftgate at the light" },
+      { src: "images/picks/drop-56.jpg", origin: "WhatsApp Image 2026-11-22 at 22.04.02.jpeg", alt: "Man asleep below a striped wave mural as a pigeon crosses the paint" },
     ],
   },
   {
@@ -57,6 +58,8 @@ const COLLECTIONS = [
       { src: "images/picks/lp-1029.jpg", alt: "Doll's face peering out from behind a security grate" },
       { src: "images/picks/lp-1052.jpg", alt: "Bare mannequin legs lashed to an iron fence in trash bags" },
       { src: "images/picks/lp-1438.jpg", alt: "One orange shopping cart alone in an empty parking lot" },
+      { src: "images/picks/drop-57.jpg", origin: "WhatsApp Image 2026-11-22 at 22.18.07.jpeg", alt: "Inflatable doll holding a gold frame inside orange construction netting" },
+      { src: "images/picks/drop-61.jpg", origin: "PHOTO-2026-11-05-21-02-44.jpg", alt: "Bank of battered lobby mailboxes hanging open under the house rules" },
     ],
   },
   {
@@ -83,6 +86,9 @@ const COLLECTIONS = [
       // moved in from Travels / City Lights: all cars live here now
       { src: "images/picks/lp-0007.jpg", alt: "Back of a semi trailer catching gold light on the highway at dusk" },
       { src: "images/picks/lp-0277.jpg", alt: "Yellow cabs idling under sodium light at night" },
+      { src: "images/picks/drop-51.jpg", origin: "WhatsApp Image 2026-11-10 at 22.05.03.jpeg", alt: "Kid in a rainbow hat dwarfed by a graffiti-bombed camper van in the rain" },
+      { src: "images/picks/drop-52.jpg", origin: "WhatsApp Image 2026-11-10 at 22.04.50.jpeg", alt: "White work van on Eldridge Street editorialized in red spray paint" },
+      { src: "images/picks/drop-54.jpg", origin: "WhatsApp Image 2026-11-10 at 22.03.23.jpeg", alt: "Cybertruck tagged in yellow bubble letters outside the projects" },
     ],
   },
   {
@@ -126,6 +132,11 @@ const COLLECTIONS = [
       { src: "images/picks/drop-40.jpg", origin: "40.jpg", alt: "Katz's corner sign under a sky full of distant helicopters" },
       { src: "images/picks/drop-45.jpg", origin: "45.jpg", alt: "Broadway falling into shadow on the way downtown at dusk" },
       { src: "images/picks/drop-47.jpg", origin: "47.jpg", alt: "Low sun pouring gold across an emptied avenue" },
+      { src: "images/picks/drop-58.jpg", origin: "WhatsApp Image 2026-11-22 at 22.19.56.jpeg", alt: "Morning sun turning the window blind into a glowing orange Rothko" },
+      { src: "images/picks/drop-60.jpg", origin: "PHOTO-2026-11-09-19-44-53 2.jpg", alt: "Sure Thing Chapel neon hearts glowing red over the sidewalk" },
+      { src: "images/picks/drop-64.jpg", origin: "PHOTO-2026-10-17-11-00-45.jpg", alt: "The Astor Place cube balanced before Cooper Union in the rain" },
+      { src: "images/picks/drop-65.jpg", origin: "PHOTO-2026-10-17-10-50-17.jpg", alt: "Empire State burning white through storm clouds over dark rooftops" },
+      { src: "images/picks/drop-66.jpg", origin: "PHOTO-2026-10-17-10-45-57.jpg", alt: "Allen Street intersection shining empty in the rain at night" },
     ],
   },
   {
@@ -173,6 +184,7 @@ const COLLECTIONS = [
       { src: "images/picks/drop-44.jpg", origin: "44.jpg", alt: "Brick path winding through a shaded community garden" },
       // origin: dropped 2026-12-01 as 48.jpg (no EXIF)
       { src: "images/picks/drop-48.jpg", origin: "48.jpg", alt: "Lightning splitting a pink storm sky over the backyard pool" },
+      { video: "videos/luke-vid-02.mp4", src: "videos/luke-vid-02.mp4", origin: "VIDEO-2026-10-17-11-06-37.mp4", alt: "Video: gulls milling around the striped parking lot" },
     ],
   },
 ];
@@ -226,6 +238,7 @@ COLLECTIONS.push({
     { src: "images/picks/drop-10.jpg", origin: "10.jpg", alt: "Nikita poster given a cursive moustache and blacked-out eyes" },
     // origin: dropped 2026-12-01 as 46.jpg (no EXIF)
     { src: "images/picks/drop-46.jpg", origin: "46.jpg", alt: "ROA's giant sleeping rat painted on a stoop wall" },
+    { src: "images/picks/drop-53.jpg", origin: "WhatsApp Image 2026-11-10 at 22.03.49.jpeg", alt: "Cellar doors painted as a wedge of cheese with a mouse peeking over" },
   ],
 });
 
@@ -272,6 +285,9 @@ COLLECTIONS.push({
     { src: "images/picks/drop-08.jpg", origin: "8.jpg", alt: "Crescent moon over a lamplit backyard fence at dusk" },
     // origin: dropped 2026-12-01 as 15.jpg (no EXIF)
     { src: "images/picks/drop-15.jpg", origin: "15.jpg", alt: "Strip-mall parking lot going blue at dusk under lamp flare" },
+    { src: "images/picks/drop-59.jpg", origin: "WhatsApp Image 2026-11-22 at 21.59.49.jpeg", alt: "Maple leaves flooding a backyard around the gray shed" },
+    { src: "images/picks/drop-63.jpg", origin: "PHOTO-2026-10-17-12-08-33.jpg", alt: "Red car reflected in the flooded motel lot between blue doors" },
+    { video: "videos/luke-vid-01.mp4", src: "videos/luke-vid-01.mp4", origin: "VIDEO-2026-10-17-12-07-06.mp4", alt: "Video: lawn chairs around the covered pool while leaves blow across the patio" },
   ],
 });
 
@@ -297,6 +313,8 @@ COLLECTIONS.push({
     { src: "images/archive/sb-0589.jpg", alt: "Wheelchair drinker silhouette on tiles" },
     { src: "images/archive/sb-0641.jpg", alt: "Chimney shadow slanting down a brick face" },
     { src: "images/archive/sb-0644.jpg", alt: "Leaf shadows on an amber wall" },
+    { src: "images/picks/drop-55.jpg", origin: "WhatsApp Image 2026-11-22 at 22.04.02 (1).jpeg", alt: "Traffic light, dog and walkers thrown in shadow across a wave mural" },
+    { src: "images/picks/drop-62.jpg", origin: "PHOTO-2026-10-17-12-15-40.jpg", alt: "Spiral stairs throwing soft light up a knotty pine wall" },
   ],
 });
 

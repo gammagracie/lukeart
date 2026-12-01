@@ -24,7 +24,7 @@
   }
 
   function thumbSrc(src) {
-    return "images/thumbs/" + src.split("/").pop();
+    return "images/thumbs/" + src.split("/").pop().replace(/\.mp4$/, ".jpg");
   }
 
   function render(q) {
@@ -50,7 +50,7 @@
       a.href = "collection.html?c=" + encodeURIComponent(p.slug) + "&i=" + p.idx;
       a.title = p.alt + " (" + p.title + ")";
       const img = document.createElement("img");
-      const sm = "images/thumbs-sm/" + p.src.split("/").pop();
+      const sm = "images/thumbs-sm/" + p.src.split("/").pop().replace(/\.mp4$/, ".jpg");
       img.src = sm;
       img.srcset = sm + " 240w, " + thumbSrc(p.src) + " 440w";
       img.sizes = "(max-width: 720px) 28vw, 160px";

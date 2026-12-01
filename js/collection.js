@@ -11,11 +11,14 @@
   const counter = document.getElementById("counter");
   const backBtn = document.getElementById("backToSheet");
 
+  function thumbName(src) {
+    return src.split("/").pop().replace(/\.mp4$/, ".jpg");
+  }
   function thumbSrc(src) {
-    return "images/thumbs/" + src.split("/").pop();
+    return "images/thumbs/" + thumbName(src);
   }
   function thumbSmSrc(src) {
-    return "images/thumbs-sm/" + src.split("/").pop();
+    return "images/thumbs-sm/" + thumbName(src);
   }
 
   /* ---------- contact sheet (interim screen) ---------- */
@@ -42,7 +45,7 @@
       const im = coll.images[k];
       const cell = document.createElement("button");
       cell.type = "button";
-      cell.className = "cell";
+      cell.className = im.video ? "cell is-video" : "cell";
       const img = document.createElement("img");
       img.src = thumbSmSrc(im.src);
       img.srcset = thumbSmSrc(im.src) + " 240w, " + thumbSrc(im.src) + " 440w";
@@ -74,10 +77,20 @@
     for (const im of coll.images) {
       const s = document.createElement("div");
       s.className = "slide";
-      const img = document.createElement("img");
-      img.dataset.src = im.src;
-      img.alt = im.alt || "";
-      s.appendChild(img);
+      if (im.video) {
+        const v = document.createElement("video");
+        v.dataset.src = im.video;
+        v.controls = true;
+        v.playsInline = true;
+        v.preload = "none";
+        v.poster = thumbSrc(im.video);
+        s.appendChild(v);
+      } else {
+        const img = document.createElement("img");
+        img.dataset.src = im.src;
+        img.alt = im.alt || "";
+        s.appendChild(img);
+      }
       sFrag.appendChild(s);
       slides.push(s);
     }
@@ -126,15 +139,18 @@
   let inCarousel = false;
 
   function hydrate(k) {
-    // Load only the current slide's image and its neighbors.
+    // Load only the current slide's media and its neighbors.
     const s = slides[(k + slides.length) % slides.length];
-    const img = s && s.querySelector("img[data-src]");
-    if (img) { img.src = img.dataset.src; img.removeAttribute("data-src"); }
+    const m = s && s.querySelector("img[data-src], video[data-src]");
+    if (m) { m.src = m.dataset.src; m.removeAttribute("data-src"); }
   }
 
   function show(n) {
     i = (n + slides.length) % slides.length;
-    slides.forEach((s, k) => s.classList.toggle("current", k === i));
+    slides.forEach((s, k) => {
+      s.classList.toggle("current", k === i);
+      if (k !== i) { const v = s.querySelector("video"); if (v && !v.paused) v.pause(); }
+    });
     thumbs.forEach((t, k) => t.classList.toggle("current", k === i));
     hydrate(i); hydrate(i + 1); hydrate(i - 1);
     counter.textContent = (i + 1) + " / " + coll.images.length;
