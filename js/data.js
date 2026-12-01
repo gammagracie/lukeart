@@ -5,9 +5,11 @@ const COLLECTIONS = [
     slug: "people",
     title: "City Folks",
     intro:
-      "Nobody in New York is posing, and everybody is. These are the people the city " +
-      "arranges in front of you for one second at a time — in windows, in sun, in their " +
-      "own world — if you happen to be looking.",
+      "Unposed and natural, going about life — observing, being observed, forgotten " +
+      "and memorable. Standing, sitting, flexing, busy, bored, oblivious, " +
+      "self-obsessed, caring. These are the people the city arranged in front of you " +
+      "for one second at a time — in windows, in sun, in their own world — if you " +
+      "happen to be looking.",
     images: [
       { src: "images/luke-01.jpg", alt: "Shirtless man with a towel draped over his head standing in hard sun against graffiti-covered metal doors" },
       { src: "images/luke-02.jpg", alt: "Older man with a white mustache leaning out of a brick tenement window" },
