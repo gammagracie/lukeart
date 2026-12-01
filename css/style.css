@@ -276,6 +276,24 @@ body.mode-carousel .arrow {
 body.mode-carousel .back-to-sheet { display: inline; }
 .back-to-sheet:hover { color: var(--paper); }
 
+/* X back to the contact sheet (carousel only) */
+.close-x { display: none; }
+body.mode-carousel .close-x {
+  display: block;
+  position: fixed;
+  top: 92px;
+  right: 40px;
+  z-index: 6;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--paper);
+  padding: 8px;
+  line-height: 0;
+}
+body.mode-carousel .close-x svg { width: 22px; height: 22px; }
+body.mode-carousel .close-x:hover { color: var(--accent); }
+
 /* thumbnail strip under the carousel */
 
 .strip {
@@ -517,6 +535,7 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
   /* svg geometry puts the chevron tip ~9px inside its box: 1px + 9px = 10px from the edge */
   .arrow.prev { left: 1px; padding: 10px 0; }
   .arrow.next { right: 1px; padding: 10px 0; }
+  body.mode-carousel .close-x { top: 70px; right: 12px; }
   .stage { height: calc(100vh - 280px); }
   .stage-footer { padding: 12px 20px 22px; }
   .sheet { padding: 6px 20px 50px; }

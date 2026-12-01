@@ -174,6 +174,7 @@
   document.getElementById("nextBtn").addEventListener("click", () => show(i + 1));
   document.getElementById("prevBtn").addEventListener("click", () => show(i - 1));
   backBtn.addEventListener("click", backToSheet);
+  document.getElementById("closeBtn").addEventListener("click", backToSheet);
 
   // Swipe to change slides (mobile)
   let touchX = null, touchY = null;

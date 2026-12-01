@@ -38,6 +38,7 @@ const COLLECTIONS = [
       // origin: dropped 2026-12-01 as 49.jpg, 50.jpg (no EXIF)
       { src: "images/picks/drop-50.jpg", origin: "50.jpg", alt: "Diane Keaton in her hat laughing beside a truck's liftgate at the light" },
       { src: "images/picks/drop-56.jpg", origin: "WhatsApp Image 2026-11-22 at 22.04.02.jpeg", alt: "Man asleep below a striped wave mural as a pigeon crosses the paint" },
+      { src: "images/picks/drop-69.jpg", origin: "PHOTO-2026-10-12-14-40-45.jpg", alt: "Bearded man in blue mid-stride along an empty strip-mall sidewalk" },
     ],
   },
   {
@@ -137,6 +138,7 @@ const COLLECTIONS = [
       { src: "images/picks/drop-64.jpg", origin: "PHOTO-2026-10-17-11-00-45.jpg", alt: "The Astor Place cube balanced before Cooper Union in the rain" },
       { src: "images/picks/drop-65.jpg", origin: "PHOTO-2026-10-17-10-50-17.jpg", alt: "Empire State burning white through storm clouds over dark rooftops" },
       { src: "images/picks/drop-66.jpg", origin: "PHOTO-2026-10-17-10-45-57.jpg", alt: "Allen Street intersection shining empty in the rain at night" },
+      { src: "images/picks/drop-68.jpg", origin: "PHOTO-2026-09-25-19-18-08.jpg", alt: "Copper glass supertall catching the last light over the Manhattan Bridge" },
     ],
   },
   {
@@ -185,6 +187,7 @@ const COLLECTIONS = [
       // origin: dropped 2026-12-01 as 48.jpg (no EXIF)
       { src: "images/picks/drop-48.jpg", origin: "48.jpg", alt: "Lightning splitting a pink storm sky over the backyard pool" },
       { video: "videos/luke-vid-02.mp4", src: "videos/luke-vid-02.mp4", origin: "VIDEO-2026-10-17-11-06-37.mp4", alt: "Video: gulls milling around the striped parking lot" },
+      { src: "images/picks/drop-67.jpg", origin: "PHOTO-2026-09-20-21-06-49.jpg", alt: "Pigeon flock exploding off a wet sidewalk around two walkers" },
     ],
   },
 ];
@@ -288,6 +291,7 @@ COLLECTIONS.push({
     { src: "images/picks/drop-59.jpg", origin: "WhatsApp Image 2026-11-22 at 21.59.49.jpeg", alt: "Maple leaves flooding a backyard around the gray shed" },
     { src: "images/picks/drop-63.jpg", origin: "PHOTO-2026-10-17-12-08-33.jpg", alt: "Red car reflected in the flooded motel lot between blue doors" },
     { video: "videos/luke-vid-01.mp4", src: "videos/luke-vid-01.mp4", origin: "VIDEO-2026-10-17-12-07-06.mp4", alt: "Video: lawn chairs around the covered pool while leaves blow across the patio" },
+    { src: "images/picks/drop-70.jpg", origin: "PHOTO-2026-10-12-14-41-34.jpg", alt: "Kentucky bar's broken sign over a graffiti shutter in Barcelona" },
   ],
 });
 
