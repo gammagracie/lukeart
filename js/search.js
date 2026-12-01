@@ -33,7 +33,7 @@
       results.hidden = true;
       empty.hidden = true;
       index.style.display = "";
-      label.textContent = "Collections";
+      label.textContent = "";
       return;
     }
     const hits = PHOTOS.filter((p) => terms.every((t) => p.hay.includes(t)));
@@ -58,6 +58,21 @@
       grid.appendChild(a);
     }
   }
+
+  // Magnifier icon in the nav shows/hides the search field.
+  const bar = document.querySelector(".search-bar");
+  const toggle = document.getElementById("searchToggle");
+  function openSearch() {
+    bar.hidden = false;
+    input.focus();
+  }
+  if (toggle) {
+    toggle.addEventListener("click", () => {
+      if (bar.hidden) { openSearch(); }
+      else { bar.hidden = true; input.value = ""; render(""); }
+    });
+  }
+  if (new URLSearchParams(location.search).get("search")) openSearch();
 
   let t;
   input.addEventListener("input", () => {
