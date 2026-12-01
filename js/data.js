@@ -35,6 +35,9 @@ const COLLECTIONS = [
       { src: "images/picks/drop-18.jpg", origin: "18.jpg", alt: "Tailor-shop window still life while a red dress blurs past outside" },
       { src: "images/picks/drop-24.jpg", origin: "24.jpg", alt: "Smiling man in sunglasses carrying a bag of roses on First Avenue" },
       { src: "images/picks/drop-34.jpg", origin: "34.jpg", alt: "Man in a gunmetal suit and bright blue shoes waiting with his camo bag" },
+      // origin: dropped 2026-12-01 as 49.jpg, 50.jpg (no EXIF)
+      { src: "images/picks/drop-49.jpg", origin: "49.jpg", alt: "Wind-blown shadow self-portrait on sunlit red brick" },
+      { src: "images/picks/drop-50.jpg", origin: "50.jpg", alt: "Diane Keaton in her hat laughing beside a truck's liftgate at the light" },
     ],
   },
   {
@@ -167,6 +170,8 @@ const COLLECTIONS = [
       { src: "images/picks/drop-30.jpg", origin: "30.jpg", alt: "Ivy hanging over a wall like a green curtain under the roofline" },
       // origin: dropped 2026-12-01 as 44.jpg (no EXIF)
       { src: "images/picks/drop-44.jpg", origin: "44.jpg", alt: "Brick path winding through a shaded community garden" },
+      // origin: dropped 2026-12-01 as 48.jpg (no EXIF)
+      { src: "images/picks/drop-48.jpg", origin: "48.jpg", alt: "Lightning splitting a pink storm sky over the backyard pool" },
     ],
   },
 ];

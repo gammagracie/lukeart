@@ -33,8 +33,11 @@ html, body {
 
 body {
   min-height: 100vh;
-  /* darker gray rising from the bottom-right corner toward the top left */
-  background: linear-gradient(315deg, #444444 0%, #585858 35%, var(--bg) 70%) fixed;
+  /* darker gray behind the logo fading toward bottom-right,
+     over the darker gray rising from the bottom-right corner */
+  background:
+    linear-gradient(135deg, rgba(0, 0, 0, 0.26) 0%, rgba(0, 0, 0, 0) 45%) fixed,
+    linear-gradient(315deg, #444444 0%, #585858 35%, var(--bg) 70%) fixed;
 }
 
 a { text-decoration: none; color: inherit; }
@@ -232,9 +235,9 @@ body.mode-carousel .stage {
 body.mode-carousel .stage-footer { padding: 10px 40px 25px; }
 body.mode-carousel .arrow {
   position: fixed;
-  top: auto;
-  bottom: 100px;
-  transform: none;
+  top: 50vh;
+  bottom: auto;
+  transform: translateY(-50%);
 }
 
 .back-to-sheet {
