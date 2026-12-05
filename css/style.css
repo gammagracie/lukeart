@@ -659,3 +659,72 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
   .strip { padding: 8px 20px 2px; }
   .page-body { padding: 24px 20px; }
 }
+
+/* ---------- home: Vogue treatment (gold ground, Didot index) ---------- */
+
+body.home {
+  background:
+    linear-gradient(160deg, rgba(255, 246, 222, 0.22) 0%, rgba(255, 255, 255, 0) 40%) fixed,
+    radial-gradient(120% 90% at 70% 10%, rgba(222, 188, 120, 0.55) 0%, rgba(222, 188, 120, 0) 60%) fixed,
+    linear-gradient(115deg, #8a6a3c 0%, #a9854e 40%, #c9a86a 55%, #9c7843 100%) fixed;
+}
+
+body.home .site-header {
+  background: rgba(140, 110, 65, 0.25);
+  align-items: flex-start;
+}
+
+body.home .site-title {
+  position: relative;
+  font-family: var(--franklin);
+  font-weight: 800;
+  font-size: clamp(26px, 5vw, 44px);
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  color: #111;
+}
+body.home .site-title a { position: relative; display: inline-block; z-index: 1; white-space: nowrap; }
+body.home .site-title .echo {
+  position: absolute;
+  left: 3px; top: 3px;
+  color: var(--accent);
+  z-index: -1;
+  white-space: nowrap;
+}
+
+body.home .site-nav { padding-top: 8px; }
+body.home .site-nav a { color: #1a1208; font-weight: 800; opacity: 1; }
+body.home .site-nav a:hover,
+body.home .site-nav a.active { color: var(--accent); }
+body.home .search-toggle { color: #1a1208; }
+body.home .search-toggle:hover { color: var(--accent); }
+body.home .nav-toggle span { background: #111; }
+
+body.home .search-bar input {
+  color: #111;
+  border-bottom-color: rgba(0, 0, 0, 0.4);
+}
+body.home .search-bar input::placeholder { color: rgba(0, 0, 0, 0.5); }
+body.home .search-empty { color: rgba(0, 0, 0, 0.6); }
+
+body.home .collection-index a.coll {
+  font-family: Didot, "Didot LT STD", "Bodoni Moda", serif;
+  font-weight: 500;
+  line-height: 1.32;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: #111;
+}
+body.home .collection-index a.coll:hover {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: #fff;
+}
+body.home .collection-index a.coll sup {
+  color: #fff;
+  -webkit-text-fill-color: currentColor;
+  background: #111;
+  padding: 2px;
+}
+body.home .collection-index a.coll sup { color: var(--accent); }
+body.home .collection-index a.coll:hover sup { color: #fff; }

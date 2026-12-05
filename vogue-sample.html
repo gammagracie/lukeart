@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vogue sample — Luke Mathews</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..900&family=Figtree:wght@300..900&display=swap" rel="stylesheet">
+<style>
+  @font-face {
+    font-family: "Vogue";
+    src: url("fonts/Vogue-Regular.otf") format("opentype");
+    font-display: swap;
+  }
+  :root { --accent:#2fc6b4; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    min-height: 100vh;
+    font-family: "Figtree", sans-serif;
+    background:
+      linear-gradient(160deg, rgba(255,246,222,0.22) 0%, rgba(255,255,255,0) 40%) fixed,
+      radial-gradient(120% 90% at 70% 10%, rgba(222,188,120,0.55) 0%, rgba(222,188,120,0) 60%) fixed,
+      linear-gradient(115deg, #8a6a3c 0%, #a9854e 40%, #c9a86a 55%, #9c7843 100%) fixed;
+  }
+  .site-header {
+    position: sticky; top: 0; z-index: 25;
+    display: flex; align-items: flex-start; justify-content: space-between;
+    padding: 22px 40px 16px;
+    background: rgba(140,110,65,0.25);
+    backdrop-filter: blur(10px);
+  }
+  /* stacked logo: black Figtree, teal copy directly below */
+  .site-title { font: 800 clamp(26px,5vw,44px)/1.02 "Figtree", sans-serif; text-transform: uppercase; letter-spacing: 0.01em; }
+  .site-title a { position: relative; display: inline-block; color: #111; text-decoration: none; z-index: 1; white-space: nowrap; }
+  .site-title .echo { position: absolute; left: 3px; top: 3px; color: var(--accent); z-index: -1; white-space: nowrap; }
+  .site-nav { padding-top: 8px; }
+  .site-nav a { font: 800 14px "Figtree", sans-serif; color: #1a1208; text-decoration: none; margin-left: 22px; letter-spacing: 0.06em; text-transform: uppercase; }
+
+  .label { font: 600 12px "Figtree", sans-serif; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(20,12,0,0.55); padding: 26px 40px 4px; }
+  .collection-index { padding: 0 40px 30px; }
+  .collection-index a.coll {
+    display: block;
+    width: fit-content;
+    font-family: "Vogue", "Bodoni Moda", Didot, serif;
+    font-weight: 500;
+    font-size: clamp(30px, min(6vh, 7vw), 96px);
+    line-height: 1.32;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    color: #111;
+    text-decoration: none;
+  }
+  /* hover: identical text, color swaps (exact same position, no shift) */
+  .collection-index a.coll .t { position: relative; display: inline-block; }
+  .collection-index a.coll .t::after {
+    content: attr(data-text);
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    color: var(--hov, #ff2d87);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .collection-index a.coll:hover .t::after { opacity: 1; }
+  /* colored versions: text itself turns the color, black drop shadow 1,1 */
+  .collection-index.front a.coll .t::after,
+  .collection-index.behind a.coll .t::after { content: none; }
+  .collection-index.front a.coll:hover,
+  .collection-index.behind a.coll:hover {
+    color: var(--hov, #ff2d87);
+    text-shadow: 1px 0 0 #111;
+  }
+  /* white version: Didot, 2px shadow, aqua numbers */
+  #listB a.coll { font-family: Didot, "Didot LT STD", "Bodoni Moda", serif; }
+  #listB a.coll:hover { text-shadow: -1px 0 0 #111; }
+  #listB a.coll sup { color: var(--accent); }
+  #listB a.coll:hover sup { color: #fff; }
+  /* C: white/Didot, hover with NO drop shadow */
+  #listC a.coll { font-family: Didot, "Didot LT STD", "Bodoni Moda", serif; }
+  #listC a.coll:hover { text-shadow: none; }
+  #listC a.coll sup { color: var(--accent); }
+  #listC a.coll:hover sup { color: #fff; }
+  .collection-index a.coll:hover sup { color: var(--hov, var(--accent)); }
+
+  .collection-index a.coll sup {
+    font: 600 clamp(12px,1.3vw,16px) "Figtree", sans-serif;
+    letter-spacing: 0.04em;
+    color: #fff;
+    background: #111;
+    padding: 2px;
+    margin-left: 10px;
+  }
+  @media (max-width: 720px) {
+    .label { padding: 20px 20px 4px; }
+    .collection-index { padding: 0 20px 30px; }
+    .collection-index a.coll { font-size: 10.5vw; line-height: 1.4; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <h1 class="site-title">
+    <a href="index.html">Luke Mathews<span class="echo" aria-hidden="true">Luke Mathews</span></a>
+  </h1>
+  <nav class="site-nav">
+    <a href="index.html">Collections</a>
+    <a href="about.html">About Luke</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="label">A — text turns color, black drop shadow 1×1</div>
+<nav class="collection-index front" id="listA"></nav>
+
+<div class="label">B — white hovers</div>
+<nav class="collection-index front" id="listB"></nav>
+
+<div class="label">C — white/Didot, no drop shadow</div>
+<nav class="collection-index behind" id="listC"></nav>
+
+<script src="js/archive-data.js?v=33"></script>
+<script src="js/data.js?v=33"></script>
+<script>
+  const HOT = ["#ff2d87", "#00e5cf", "#ff4d00", "#ffe600"]; // hot pink, bright teal, hot orange, bright yellow
+  function build(el, colors, behind, fixed) {
+    let last = null;
+    for (const c of COLLECTIONS) {
+      const a = document.createElement("a");
+      a.className = "coll";
+      a.href = "collection.html?c=" + encodeURIComponent(c.slug);
+      a.innerHTML = '<span class="t" data-text="' + c.title + '">' + c.title + "</span><sup>#" + c.images.length + "</sup>";
+      let pool = colors.filter((x) => x !== last);
+      if (!pool.length) pool = colors;
+      const col = pool[Math.floor(Math.random() * pool.length)];
+      last = col;
+      a.style.setProperty("--hov", col);
+      el.appendChild(a);
+    }
+  }
+  build(document.getElementById("listA"), HOT, true, 3);
+  build(document.getElementById("listB"), ["#ffffff"]);
+  build(document.getElementById("listC"), ["#ffffff"], true, 0);
+</script>
+</body>
+</html>
