@@ -72,6 +72,14 @@ a { text-decoration: none; color: inherit; }
 
 .site-title .kern-at { letter-spacing: -0.01em; }
 
+body.series .site-title {
+  font-family: var(--franklin);
+  font-weight: 800;
+  font-size: clamp(26px, 5vw, 44px);
+  letter-spacing: 0.01em;
+}
+body.series .site-title .kern-at { letter-spacing: 0.01em; }
+
 .site-title .crumb {
   font-family: var(--franklin);
   color: var(--paper);
