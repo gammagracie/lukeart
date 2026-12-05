@@ -326,7 +326,6 @@ COLLECTIONS.push({
     "over the sidewalk, a self-portrait the wind keeps restyling. The city's other " +
     "population — attached at the feet, gone by evening.",
   images: [
-    { src: "images/picks/drop-49.jpg", origin: "49.jpg", alt: "Wind-blown shadow self-portrait on sunlit red brick" },
     { src: "images/archive/sb-0503.jpg", alt: "Wind-blown shadow self against red brick" },
     { src: "images/archive/sb-0022.jpg", alt: "Head silhouette shadow on a sunlit wall" },
     { src: "images/archive/sb-0101.jpg", alt: "Climbing figure's shadow thrown on a chain-link fence" },
