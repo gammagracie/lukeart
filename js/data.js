@@ -61,6 +61,8 @@ const COLLECTIONS = [
       { src: "images/picks/lp-1438.jpg", alt: "One orange shopping cart alone in an empty parking lot" },
       { src: "images/picks/drop-57.jpg", origin: "WhatsApp Image 2026-11-22 at 22.18.07.jpeg", alt: "Inflatable doll holding a gold frame inside orange construction netting" },
       { src: "images/picks/drop-61.jpg", origin: "PHOTO-2026-11-05-21-02-44.jpg", alt: "Bank of battered lobby mailboxes hanging open under the house rules" },
+      { src: "images/picks/drop-131.jpg", origin: "131.jpg", alt: "Fridge magnets spelling EMMA JUST FARTED ON LIVE TV" },
+      { src: "images/picks/drop-134.jpg", origin: "134.jpg", alt: "Gallon of orange drink left at the base of a tagged lamppost" },
     ],
   },
   {
@@ -113,6 +115,7 @@ const COLLECTIONS = [
       { src: "images/archive/sb-0455.jpg", origin: "81.png", alt: "Road bike leaning by the Bernie-postered food cart" },
       { src: "images/archive/sb-0311.jpg", origin: "82.png", alt: "Blue Econoline van and an old Mercedes paired in a brick courtyard" },
       { src: "images/archive/sb-0095.jpg", origin: "84.png", alt: "Silver Jaguar 420G parked below an ivy-covered wall" },
+      { src: "images/picks/drop-133.jpg", origin: "133.jpg", alt: "Two-tone Gyro House van under CVS scaffolding in the rain" },
     ],
   },
   {
@@ -265,6 +268,7 @@ COLLECTIONS.push({
     // origin: dropped 2026-12-01 as 46.jpg (no EXIF)
     { src: "images/picks/drop-46.jpg", origin: "46.jpg", alt: "ROA's giant sleeping rat painted on a stoop wall" },
     { src: "images/picks/drop-53.jpg", origin: "WhatsApp Image 2026-11-10 at 22.03.49.jpeg", alt: "Cellar doors painted as a wedge of cheese with a mouse peeking over" },
+    { src: "images/picks/drop-132.jpg", origin: "132.jpg", alt: "DOPE tags rainbow-stacked down a black East Village corner" },
   ],
 });
 
