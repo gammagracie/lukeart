@@ -345,6 +345,7 @@ COLLECTIONS.push({
     { src: "images/archive/sb-0101.jpg", alt: "Climbing figure's shadow thrown on a chain-link fence" },
     { src: "images/archive/sb-0127.jpg", alt: "Street pole shadow like a hooked line on concrete" },
     { src: "images/picks/mw-02.jpg", origin: "mewe-img-1668723938753.jpg", alt: "Zigzag railing shadow folded across a peeling two-tone wall" },
+    { src: "images/picks/drop-135.jpg", origin: "135.jpg", alt: "Cat silhouette caught in window-gate shadows beside a dimmer switch" },
     { src: "images/archive/sb-0157.jpg", alt: "Traffic light shadow bent across a steel wall" },
     { src: "images/archive/sb-0171.jpg", alt: "Woman on her phone under a looping lamppost shadow" },
     { src: "images/archive/sb-0268.jpg", alt: "Figure shadow cast long on mossy grass" },
