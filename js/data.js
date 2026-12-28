@@ -121,6 +121,7 @@ const COLLECTIONS = [
       { src: "images/archive/sb-0311.jpg", origin: "82.png", alt: "Blue Econoline van and an old Mercedes paired in a brick courtyard" },
       { src: "images/archive/sb-0095.jpg", origin: "84.png", alt: "Silver Jaguar 420G parked below an ivy-covered wall" },
       { src: "images/picks/drop-133.jpg", origin: "133.jpg", alt: "Two-tone Gyro House van under CVS scaffolding in the rain" },
+      { src: "images/picks/mw-03.jpg", origin: "mewe-img-1668723942871.jpg", alt: "Minivan brake lights burning red outside a dead shopping mall" },
     ],
   },
   {
@@ -171,7 +172,6 @@ const COLLECTIONS = [
       { src: "images/picks/drop-66.jpg", origin: "PHOTO-2026-10-17-10-45-57.jpg", alt: "Allen Street intersection shining empty in the rain at night" },
       { src: "images/picks/drop-86.jpg", origin: "PHOTO-2026-09-25-19-18-08.jpg", alt: "Copper glass supertall catching the last light over the Manhattan Bridge" },
       { src: "images/picks/mw-07.jpg", origin: "mewe-img-1668723957240.jpg", alt: "Empire State Building glowing purple into low night fog" },
-      { src: "images/picks/mw-03.jpg", origin: "mewe-img-1668723942871.jpg", alt: "Minivan brake lights burning red outside a dead shopping mall" },
     ],
   },
   {
