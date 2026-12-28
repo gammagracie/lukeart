@@ -159,10 +159,14 @@ body.series .site-title .kern-at { letter-spacing: 0.01em; }
 
 .collection-index {
   padding: 0 40px 80px;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 50px;
+  align-items: baseline;
 }
 
 .collection-index a.coll {
-  display: block;
+  display: inline-block;
   font-family: var(--franklin);
   font-weight: 800;
   /* sized so all categories fill one screen */
