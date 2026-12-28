@@ -362,6 +362,39 @@ COLLECTIONS.push({
 // Full archive pulled from @sonyblockbuster (private account), newest first.
 if (typeof ARCHIVE !== "undefined") {
   COLLECTIONS.push({
+  slug: "video",
+  title: "VIDEO",
+  intro:
+    "Short takes \u2014 the city moving. Steam finding its way out of the street, " +
+    "a laundromat glowing like an aquarium at night, an ice cream truck idling " +
+    "under a plume. Fifteen seconds at a time.",
+  images: [
+    { src: "images/thumbs/vid-02.jpg", video: "videos/vid-02.mp4", alt: "Bubbles N Go laundromat glowing blue on E 2nd St at night" },
+    { src: "images/thumbs/vid-09.jpg", video: "videos/vid-09.mp4", alt: "Steam rising through a manhole cover between double yellow lines" },
+    { src: "images/thumbs/vid-10.jpg", video: "videos/vid-10.mp4", alt: "City bus pushing through a wall of street steam past RAISE PLOW" },
+    { src: "images/thumbs/vid-11.jpg", video: "videos/vid-11.mp4", alt: "Kelsey's Ice Cream truck under a column of steam" },
+    { src: "images/thumbs/vid-12.jpg", video: "videos/vid-12.mp4", alt: "Cyclist shadows crossing a sunlit crosswalk" },
+    { src: "images/thumbs/vid-03.jpg", video: "videos/vid-03.mp4", alt: "Animatronic mannequin swaying on a shop pedestal" },
+    { src: "images/thumbs/vid-06.jpg", video: "videos/vid-06.mp4", alt: "Low sun sparkling across a wave sliding up the sand" },
+  ],
+});
+
+COLLECTIONS.push({
+  slug: "lets-see",
+  title: "LET'S SEE",
+  intro:
+    "The maybes \u2014 clips still auditioning for a spot. Some will move up, " +
+    "some will quietly leave.",
+  images: [
+    { src: "images/thumbs/vid-01.jpg", video: "videos/vid-01.mp4", alt: "Ceiling fan spinning under curved white ceiling coves" },
+    { src: "images/thumbs/vid-04.jpg", video: "videos/vid-04.mp4", alt: "Shadow patch drifting over a scruffy summer lawn" },
+    { src: "images/thumbs/vid-05.jpg", video: "videos/vid-05.mp4", alt: "Ants working a trail through sand and dry stalks" },
+    { src: "images/thumbs/vid-07.jpg", video: "videos/vid-07.mp4", alt: "Beach cove crowd seen from the cliff path above" },
+    { src: "images/thumbs/vid-08.jpg", video: "videos/vid-08.mp4", alt: "Pigeons grazing a clover patch below a red-painted wall" },
+  ],
+});
+
+COLLECTIONS.push({
     slug: "archive",
     title: "ARCHIVE",
     intro:
