@@ -39,6 +39,10 @@ const COLLECTIONS = [
       { src: "images/picks/drop-50.jpg", origin: "50.jpg", alt: "Diane Keaton in her hat laughing beside a truck's liftgate at the light" },
       { src: "images/picks/drop-56.jpg", origin: "WhatsApp Image 2026-11-22 at 22.04.02.jpeg", alt: "Man asleep below a striped wave mural as a pigeon crosses the paint" },
       { src: "images/picks/drop-85.jpg", origin: "PHOTO-2026-10-12-14-40-45.jpg", alt: "Bearded man in blue mid-stride along an empty strip-mall sidewalk" },
+      { src: "images/picks/mw-01.jpg", origin: "mewe-img-1668723933596.jpg", alt: "Man leaning on a white wall under PARKING IN THE REAR, wheelchair beside him" },
+      { src: "images/picks/mw-08.jpg", origin: "mewe-img-1668723960269.jpg", alt: "Passerby bent over a street-photography banner on a park fence" },
+      { src: "images/picks/mw-10.jpg", origin: "mewe-img-1668723967403.jpg", alt: "Man wrapped in a fringed blanket smoking against a dark storefront" },
+      { src: "images/picks/mw-11.jpg", origin: "mewe-img-1668723969968.jpg", alt: "Man stretched out asleep on sunlit granite church steps" },
     ],
   },
   {
@@ -63,6 +67,7 @@ const COLLECTIONS = [
       { src: "images/picks/drop-61.jpg", origin: "PHOTO-2026-11-05-21-02-44.jpg", alt: "Bank of battered lobby mailboxes hanging open under the house rules" },
       { src: "images/picks/drop-131.jpg", origin: "131.jpg", alt: "Fridge magnets spelling EMMA JUST FARTED ON LIVE TV" },
       { src: "images/picks/drop-134.jpg", origin: "134.jpg", alt: "Gallon of orange drink left at the base of a tagged lamppost" },
+      { src: "images/picks/mw-09.jpg", origin: "mewe-img-1668723963070.jpg", alt: "Thrift-shelf lineup: carved cat, Polish doll, St. Jude and a pelican" },
     ],
   },
   {
@@ -165,6 +170,8 @@ const COLLECTIONS = [
       { src: "images/picks/drop-65.jpg", origin: "PHOTO-2026-10-17-10-50-17.jpg", alt: "Empire State burning white through storm clouds over dark rooftops" },
       { src: "images/picks/drop-66.jpg", origin: "PHOTO-2026-10-17-10-45-57.jpg", alt: "Allen Street intersection shining empty in the rain at night" },
       { src: "images/picks/drop-86.jpg", origin: "PHOTO-2026-09-25-19-18-08.jpg", alt: "Copper glass supertall catching the last light over the Manhattan Bridge" },
+      { src: "images/picks/mw-07.jpg", origin: "mewe-img-1668723957240.jpg", alt: "Empire State Building glowing purple into low night fog" },
+      { src: "images/picks/mw-03.jpg", origin: "mewe-img-1668723942871.jpg", alt: "Minivan brake lights burning red outside a dead shopping mall" },
     ],
   },
   {
@@ -214,6 +221,9 @@ const COLLECTIONS = [
       { src: "images/picks/drop-48.jpg", origin: "48.jpg", alt: "Lightning splitting a pink storm sky over the backyard pool" },
       { video: "videos/luke-vid-02.mp4", src: "videos/luke-vid-02.mp4", origin: "VIDEO-2026-10-17-11-06-37.mp4", alt: "Video: gulls milling around the striped parking lot" },
       { src: "images/picks/drop-87.jpg", origin: "PHOTO-2026-09-20-21-06-49.jpg", alt: "Pigeon flock exploding off a wet sidewalk around two walkers" },
+      { src: "images/picks/mw-04.jpg", origin: "mewe-img-1668723945856.jpg", alt: "White and pink oleander crowding into a mackerel sky" },
+      { src: "images/picks/mw-05.jpg", origin: "mewe-img-1668723948270.jpg", alt: "Nine pigeons silhouetted in a row along a streetlight arm" },
+      { src: "images/picks/mw-06.jpg", origin: "mewe-img-1668723951192.jpg", alt: "Cirrus and cumulus tangling in a deep blue sky" },
     ],
   },
 ];
@@ -334,6 +344,7 @@ COLLECTIONS.push({
     { src: "images/archive/sb-0022.jpg", alt: "Head silhouette shadow on a sunlit wall" },
     { src: "images/archive/sb-0101.jpg", alt: "Climbing figure's shadow thrown on a chain-link fence" },
     { src: "images/archive/sb-0127.jpg", alt: "Street pole shadow like a hooked line on concrete" },
+    { src: "images/picks/mw-02.jpg", origin: "mewe-img-1668723938753.jpg", alt: "Zigzag railing shadow folded across a peeling two-tone wall" },
     { src: "images/archive/sb-0157.jpg", alt: "Traffic light shadow bent across a steel wall" },
     { src: "images/archive/sb-0171.jpg", alt: "Woman on her phone under a looping lamppost shadow" },
     { src: "images/archive/sb-0268.jpg", alt: "Figure shadow cast long on mossy grass" },
