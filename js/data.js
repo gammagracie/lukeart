@@ -334,7 +334,7 @@ COLLECTIONS.push({
 
 COLLECTIONS.push({
   slug: "shadows",
-  title: "SHADOWS",
+  title: "IN THE SHADOWS",
   intro:
     "Cast, thrown, stretched, borrowed. Lampposts turned to fishhooks, flags folded " +
     "over the sidewalk, a self-portrait the wind keeps restyling. The city's other " +
@@ -348,13 +348,13 @@ COLLECTIONS.push({
     { src: "images/picks/drop-135.jpg", origin: "135.jpg", alt: "Cat silhouette caught in window-gate shadows beside a dimmer switch" },
     { src: "images/picks/drop-140.jpg", origin: "140.webp", alt: "Masked woman in chartreuse pants against a red brick wall cut by shadow" },
     { src: "images/picks/drop-144.jpg", origin: "144.webp", alt: "Chain-link shadows raking across a handball court wall" },
+    { src: "images/picks/drop-157.jpg", origin: "157.png", alt: "Woman in yellow pants facing a red brick wall split by a diagonal shadow" },
     { src: "images/archive/sb-0157.jpg", alt: "Traffic light shadow bent across a steel wall" },
     { src: "images/archive/sb-0171.jpg", alt: "Woman on her phone under a looping lamppost shadow" },
     { src: "images/archive/sb-0268.jpg", alt: "Figure shadow cast long on mossy grass" },
     { src: "images/archive/sb-0275.jpg", alt: "Spray shadow figure on an orange wall" },
     { src: "images/archive/sb-0515.jpg", alt: "Flag shadow folded over a sidewalk" },
     { src: "images/archive/sb-0581.jpg", alt: "Row of leaning shadows on asphalt" },
-    { src: "images/archive/sb-0589.jpg", alt: "Wheelchair drinker silhouette on tiles" },
     { src: "images/archive/sb-0641.jpg", alt: "Chimney shadow slanting down a brick face" },
     { src: "images/archive/sb-0644.jpg", alt: "Leaf shadows on an amber wall" },
     { src: "images/picks/drop-55.jpg", origin: "WhatsApp Image 2026-11-22 at 22.04.02 (1).jpeg", alt: "Traffic light, dog and walkers thrown in shadow across a wave mural" },
@@ -389,6 +389,7 @@ if (typeof ARCHIVE !== "undefined") {
     { src: "images/picks/drop-154.jpg", origin: "154.webp", alt: "Yellow-bagged bundle resting under the Citibank window" },
     { src: "images/picks/drop-155.jpg", origin: "155.webp", alt: "Standing figure fully draped in a patterned brown blanket in a doorway" },
     { src: "images/picks/drop-156.jpg", origin: "156.webp", alt: "Sleeper resting on a suitcase beneath a bright graffiti mural" },
+    { src: "images/archive/sb-0589.jpg", alt: "Wheelchair drinker silhouette on tiles" },
   ],
 });
 

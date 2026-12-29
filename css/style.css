@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Gogo Condensed";
+  src: url("../fonts/GogoCondensed.woff2") format("woff2"),
+       url("../fonts/GogoCondensed.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
 /* LUKE MATHEWS — photography portfolio
    Layout study: jaymaisel.com (gray ground, Didot index, Franklin Gothic chrome) */
 
@@ -15,8 +23,9 @@
   --accent: #2fc6b4;   /* teal */
   --logo: #2fc6b4;     /* teal, same as the counts */
   --royal: #4169e1;    /* mobile arrows */
-  --didot: "NY Irvin", Georgia, serif;
-  --franklin: "Figtree", "Helvetica Neue", Arial, sans-serif;
+  --didot: "Gogo Condensed", Georgia, serif;
+  --franklin: "Gogo Condensed", "Helvetica Neue", Arial, sans-serif;
+  --nav-font: "Figtree", "Helvetica Neue", Arial, sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -61,7 +70,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 .site-title {
-  font-family: "Anton", var(--franklin);
+  font-family: var(--franklin);
   font-weight: 400;
   font-size: clamp(38px, 8vw, 68px);
   letter-spacing: 0.08em;
@@ -81,7 +90,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 body.series .site-title {
-  font-family: "Anton", var(--franklin);
+  font-family: var(--franklin);
   font-weight: 400;
   font-size: clamp(32px, 6vw, 56px);
   letter-spacing: 0.02em;
@@ -104,6 +113,7 @@ body.series .site-title .kern-at { letter-spacing: 0.01em; }
 }
 
 .site-nav a {
+  font-family: var(--nav-font);
   font-size: 12.5px;
   letter-spacing: 0.06em;
   color: var(--paper);
@@ -175,7 +185,7 @@ body.series .site-title .kern-at { letter-spacing: 0.01em; }
 
 .collection-index a.coll {
   display: inline-block;
-  font-family: "Anton", var(--franklin);
+  font-family: var(--franklin);
   font-weight: 400;
   /* sized so all categories fill one screen */
   font-size: clamp(32px, min(7vh, 8vw), 110px);
@@ -298,7 +308,7 @@ body.series .site-title .kern-at { letter-spacing: 0.01em; }
   position: absolute;
   left: 0; right: 0; bottom: 0;
   padding: 6px 8px;
-  font-family: "Anton", var(--franklin);
+  font-family: var(--franklin);
   font-size: 12px;
   letter-spacing: 0.12em;
   color: #fff;
@@ -712,7 +722,7 @@ body.home .site-header {
 
 body.home .site-title {
   position: relative;
-  font-family: "Anton", var(--franklin);
+  font-family: var(--franklin);
   font-weight: 400;
   font-size: clamp(32px, 6vw, 56px);
   line-height: 1.02;
@@ -744,7 +754,7 @@ body.home .search-bar input::placeholder { color: rgba(0, 0, 0, 0.5); }
 body.home .search-empty { color: rgba(0, 0, 0, 0.6); }
 
 body.home .collection-index a.coll {
-  font-family: "Anton", var(--franklin);
+  font-family: var(--franklin);
   font-weight: 400;
   line-height: 1.32;
   background: none;
