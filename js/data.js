@@ -346,6 +346,7 @@ COLLECTIONS.push({
     { src: "images/archive/sb-0127.jpg", alt: "Street pole shadow like a hooked line on concrete" },
     { src: "images/picks/mw-02.jpg", origin: "mewe-img-1668723938753.jpg", alt: "Zigzag railing shadow folded across a peeling two-tone wall" },
     { src: "images/picks/drop-135.jpg", origin: "135.jpg", alt: "Cat silhouette caught in window-gate shadows beside a dimmer switch" },
+    { src: "images/picks/drop-140.jpg", origin: "140.webp", alt: "Masked woman in chartreuse pants against a red brick wall cut by shadow" },
     { src: "images/archive/sb-0157.jpg", alt: "Traffic light shadow bent across a steel wall" },
     { src: "images/archive/sb-0171.jpg", alt: "Woman on her phone under a looping lamppost shadow" },
     { src: "images/archive/sb-0268.jpg", alt: "Figure shadow cast long on mossy grass" },
@@ -363,6 +364,19 @@ COLLECTIONS.push({
 // Full archive pulled from @sonyblockbuster (private account), newest first.
 if (typeof ARCHIVE !== "undefined") {
   COLLECTIONS.push({
+  slug: "hidden",
+  title: "HIDDEN",
+  intro:
+    "People the city stops seeing \u2014 asleep under ad copy, folded into blankets, " +
+    "faces covered against the cold or the cameras. Still here.",
+  images: [
+    { src: "images/picks/drop-137.jpg", origin: "137.webp", alt: "Sleeper on the subway floor under a Black Friday ad" },
+    { src: "images/picks/drop-138.jpg", origin: "138.webp", alt: "Figure wrapped in a blue blanket on a bench by the Citi Bike rack" },
+    { src: "images/picks/drop-139.jpg", origin: "139.webp", alt: "Standing figure draped head-to-toe in a black coat, shopping bags at his feet" },
+  ],
+});
+
+COLLECTIONS.push({
   slug: "video",
   title: "VIDEO",
   intro:

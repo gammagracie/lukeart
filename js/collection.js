@@ -83,6 +83,10 @@
       img.loading = "lazy";
       img.decoding = "async";
       cell.appendChild(img);
+      const tag = document.createElement("span");
+      tag.className = "cell-tag";
+      tag.textContent = coll.title;
+      cell.appendChild(tag);
       cell.addEventListener("click", () => openCarousel(k));
       frag.appendChild(cell);
     }
