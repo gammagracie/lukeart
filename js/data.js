@@ -347,6 +347,7 @@ COLLECTIONS.push({
     { src: "images/picks/mw-02.jpg", origin: "mewe-img-1668723938753.jpg", alt: "Zigzag railing shadow folded across a peeling two-tone wall" },
     { src: "images/picks/drop-135.jpg", origin: "135.jpg", alt: "Cat silhouette caught in window-gate shadows beside a dimmer switch" },
     { src: "images/picks/drop-140.jpg", origin: "140.webp", alt: "Masked woman in chartreuse pants against a red brick wall cut by shadow" },
+    { src: "images/picks/drop-144.jpg", origin: "144.webp", alt: "Chain-link shadows raking across a handball court wall" },
     { src: "images/archive/sb-0157.jpg", alt: "Traffic light shadow bent across a steel wall" },
     { src: "images/archive/sb-0171.jpg", alt: "Woman on her phone under a looping lamppost shadow" },
     { src: "images/archive/sb-0268.jpg", alt: "Figure shadow cast long on mossy grass" },
@@ -373,6 +374,21 @@ if (typeof ARCHIVE !== "undefined") {
     { src: "images/picks/drop-137.jpg", origin: "137.webp", alt: "Sleeper on the subway floor under a Black Friday ad" },
     { src: "images/picks/drop-138.jpg", origin: "138.webp", alt: "Figure wrapped in a blue blanket on a bench by the Citi Bike rack" },
     { src: "images/picks/drop-139.jpg", origin: "139.webp", alt: "Standing figure draped head-to-toe in a black coat, shopping bags at his feet" },
+    { src: "images/picks/drop-141.jpg", origin: "141.webp", alt: "Man asleep in a coin-op massage chair, cap pulled over his eyes" },
+    { src: "images/picks/drop-142.jpg", origin: "142.webp", alt: "Hooded figure slumped forward in a wheelchair against a red and grey wall" },
+    { src: "images/picks/drop-143.jpg", origin: "143.webp", alt: "Figure folded under a plaid blanket on the Columbus Circle platform bench" },
+    { src: "images/picks/drop-145.jpg", origin: "145.webp", alt: "Man asleep on subway steps behind a packed suitcase" },
+    { src: "images/picks/drop-146.jpg", origin: "146.webp", alt: "Man stretched out on a park bench, a sheet of paper over his face" },
+    { src: "images/picks/drop-147.jpg", origin: "147.webp", alt: "Person in head-to-toe tie-dye behind a mirrored orange visor" },
+    { src: "images/picks/drop-148.jpg", origin: "148.webp", alt: "Pink blanket draped over a sleeper on a bench outside Eastanbul" },
+    { src: "images/picks/drop-149.jpg", origin: "149.webp", alt: "Figure wrapped in a grey blanket on an office chair beside a LinkNYC kiosk" },
+    { src: "images/picks/drop-150.jpg", origin: "150.webp", alt: "Man in a tan hood asleep in a wheelchair, mask hanging from one ear" },
+    { src: "images/picks/drop-151.jpg", origin: "151.webp", alt: "Wheelchair sleeper slumped beneath a thank-you-healthcare-workers ad" },
+    { src: "images/picks/drop-152.jpg", origin: "152.webp", alt: "Orange-hooded figure seated on an overturned cart at Broadway-Lafayette" },
+    { src: "images/picks/drop-153.jpg", origin: "153.webp", alt: "Sleeper under plastic sheeting below a Citibank investing ad" },
+    { src: "images/picks/drop-154.jpg", origin: "154.webp", alt: "Yellow-bagged bundle resting under the Citibank window" },
+    { src: "images/picks/drop-155.jpg", origin: "155.webp", alt: "Standing figure fully draped in a patterned brown blanket in a doorway" },
+    { src: "images/picks/drop-156.jpg", origin: "156.webp", alt: "Sleeper resting on a suitcase beneath a bright graffiti mural" },
   ],
 });
 
@@ -406,6 +422,15 @@ COLLECTIONS.push({
     { src: "images/thumbs/vid-05.jpg", video: "videos/vid-05.mp4", alt: "Ants working a trail through sand and dry stalks" },
     { src: "images/thumbs/vid-07.jpg", video: "videos/vid-07.mp4", alt: "Beach cove crowd seen from the cliff path above" },
     { src: "images/thumbs/vid-08.jpg", video: "videos/vid-08.mp4", alt: "Pigeons grazing a clover patch below a red-painted wall" },
+  ],
+});
+
+COLLECTIONS.push({
+  slug: "unfiled",
+  title: "UNFILED",
+  intro:
+    "The in-box \u2014 photographs that haven\u2019t found their category yet.",
+  images: [
   ],
 });
 
