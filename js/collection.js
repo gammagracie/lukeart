@@ -21,6 +21,21 @@
     return "images/thumbs-sm/" + thumbName(src);
   }
 
+  // Archive is the catch-all, not a category: on hover show the
+  // collection a photo really belongs to (or UNFILED if none).
+  let catOf = null;
+  function tagFor(im) {
+    if (coll.slug !== "archive") return coll.title;
+    if (!catOf) {
+      catOf = {};
+      for (const c2 of COLLECTIONS) {
+        if (c2.slug === "archive") continue;
+        for (const im2 of c2.images) catOf[im2.src.split("/").pop()] = c2.title;
+      }
+    }
+    return catOf[im.src.split("/").pop()] || "UNFILED";
+  }
+
   /* ---------- contact sheet (interim screen) ---------- */
 
   const head = document.createElement("div");
@@ -85,7 +100,7 @@
       cell.appendChild(img);
       const tag = document.createElement("span");
       tag.className = "cell-tag";
-      tag.textContent = coll.title;
+      tag.textContent = tagFor(im);
       cell.appendChild(tag);
       cell.addEventListener("click", () => openCarousel(k));
       frag.appendChild(cell);
