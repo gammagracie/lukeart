@@ -310,6 +310,7 @@ COLLECTIONS.push({
     "up to its knees in floodwater, the Steel Pier lit up at night, one figure crossing " +
     "the flats. Sometimes the city lets him leave — proof the eye travels with him.",
   images: [
+    { src: "images/picks/drop-158.jpg", origin: "midturn-1.png", alt: "Sadhu in yellow robes beside a woman in a red sari at dusk" },
     { src: "images/picks/lp-0006.jpg", alt: "Basketball hoop nailed to a weathered barn against the treeline" },
     { src: "images/picks/lp-0017.jpg", alt: "Empty bench facing the sea on a coastal road" },
     { src: "images/picks/lp-0019.jpg", alt: "Panorama of a turquoise cove ringed with pines" },
@@ -343,7 +344,6 @@ COLLECTIONS.push({
     { src: "images/archive/sb-0503.jpg", alt: "Wind-blown shadow self against red brick" },
     { src: "images/archive/sb-0022.jpg", alt: "Head silhouette shadow on a sunlit wall" },
     { src: "images/archive/sb-0101.jpg", alt: "Climbing figure's shadow thrown on a chain-link fence" },
-    { src: "images/archive/sb-0127.jpg", alt: "Street pole shadow like a hooked line on concrete" },
     { src: "images/picks/mw-02.jpg", origin: "mewe-img-1668723938753.jpg", alt: "Zigzag railing shadow folded across a peeling two-tone wall" },
     { src: "images/picks/drop-135.jpg", origin: "135.jpg", alt: "Cat silhouette caught in window-gate shadows beside a dimmer switch" },
     { src: "images/picks/drop-140.jpg", origin: "140.webp", alt: "Masked woman in chartreuse pants against a red brick wall cut by shadow" },
@@ -375,7 +375,7 @@ if (typeof ARCHIVE !== "undefined") {
     "People the city stops seeing \u2014 asleep under ad copy, folded into blankets, " +
     "faces covered against the cold or the cameras. Still here.",
   images: [
-    { src: "images/picks/drop-137.jpg", origin: "137.webp", alt: "Sleeper on the subway floor under a Black Friday ad" },
+    { src: "images/archive/sb-0127.jpg", alt: "Sleeper on the subway floor under a Black Friday ad" },
     { src: "images/picks/drop-138.jpg", origin: "138.webp", alt: "Figure wrapped in a blue blanket on a bench by the Citi Bike rack" },
     { src: "images/picks/drop-139.jpg", origin: "139.webp", alt: "Standing figure draped head-to-toe in a black coat, shopping bags at his feet" },
     { src: "images/picks/drop-141.jpg", origin: "141.webp", alt: "Man asleep in a coin-op massage chair, cap pulled over his eyes" },
@@ -394,16 +394,17 @@ if (typeof ARCHIVE !== "undefined") {
     { src: "images/picks/drop-155.jpg", origin: "155.webp", alt: "Standing figure fully draped in a patterned brown blanket in a doorway" },
     { src: "images/picks/drop-156.jpg", origin: "156.webp", alt: "Sleeper resting on a suitcase beneath a bright graffiti mural" },
     { src: "images/archive/sb-0589.jpg", alt: "Wheelchair drinker silhouette on tiles" },
+    { src: "images/picks/drop-159.jpg", origin: "midturn-2.webp", alt: "Shirtless man with a towel draped over his head against graffitied shutters" },
   ],
 });
 
 COLLECTIONS.push({
-  slug: "video",
-  title: "VIDEO",
+  slug: "moving",
+  title: "MOVING",
   intro:
-    "Short takes \u2014 the city moving. Steam finding its way out of the street, " +
-    "a laundromat glowing like an aquarium at night, an ice cream truck idling " +
-    "under a plume. Fifteen seconds at a time.",
+    "Short takes \u2014 the city moving. Steam finding its way out of the street, "+
+    "a laundromat glowing like an aquarium at night, ants on the march. "+
+    "Fifteen seconds at a time.",
   images: [
     { src: "images/thumbs/vid-02.jpg", video: "videos/vid-02.mp4", alt: "Bubbles N Go laundromat glowing blue on E 2nd St at night" },
     { src: "images/thumbs/vid-09.jpg", video: "videos/vid-09.mp4", alt: "Steam rising through a manhole cover between double yellow lines" },
@@ -412,16 +413,6 @@ COLLECTIONS.push({
     { src: "images/thumbs/vid-12.jpg", video: "videos/vid-12.mp4", alt: "Cyclist shadows crossing a sunlit crosswalk" },
     { src: "images/thumbs/vid-03.jpg", video: "videos/vid-03.mp4", alt: "Animatronic mannequin swaying on a shop pedestal" },
     { src: "images/thumbs/vid-06.jpg", video: "videos/vid-06.mp4", alt: "Low sun sparkling across a wave sliding up the sand" },
-  ],
-});
-
-COLLECTIONS.push({
-  slug: "lets-see",
-  title: "LET'S SEE",
-  intro:
-    "The maybes \u2014 clips still auditioning for a spot. Some will move up, " +
-    "some will quietly leave.",
-  images: [
     { src: "images/thumbs/vid-01.jpg", video: "videos/vid-01.mp4", alt: "Ceiling fan spinning under curved white ceiling coves" },
     { src: "images/thumbs/vid-04.jpg", video: "videos/vid-04.mp4", alt: "Shadow patch drifting over a scruffy summer lawn" },
     { src: "images/thumbs/vid-05.jpg", video: "videos/vid-05.mp4", alt: "Ants working a trail through sand and dry stalks" },
